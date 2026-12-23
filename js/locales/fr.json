@@ -156,5 +156,10 @@
     "stressCheck": "Bilan de Stress",
     "attachmentStyle": "Style d'Attachement",
     "hspTest": "Test HSP"
+  },
+  "help": {
+    "title": "Comment les points sont comptés et à quoi ils servent",
+    "p1": "Chacune des dix scènes donne de 0 à 3 points, soit 30 au maximum. Quatre demandent ce qu’une personne peut ressentir, trois comment vous répondriez et trois vous placent au milieu d’un conflit.",
+    "p2": "Choisissez ce que vous feriez vraiment, pas ce qui sonne le mieux. Revenez ensuite aux scènes où vous avez hésité et demandez-vous de quoi l’autre avait besoin. Cet échange, seul ou avec une personne de confiance, compte plus que le nombre."
   }
 }

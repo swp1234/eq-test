@@ -156,5 +156,10 @@
     "stressCheck": "Cek Stres",
     "attachmentStyle": "Gaya Kelekatan",
     "hspTest": "Tes HSP"
+  },
+  "help": {
+    "title": "Cara penilaian dan cara memakainya",
+    "p1": "Setiap adegan dari sepuluh bernilai 0 sampai 3 poin, jadi maksimal 30. Empat adegan menanyakan perasaan seseorang, tiga menanyakan respons Anda, dan tiga menempatkan Anda di tengah konflik.",
+    "p2": "Pilih yang benar-benar akan Anda lakukan, bukan yang terdengar paling baik. Setelah itu, lihat adegan yang membuat Anda ragu dan pikirkan apa yang dibutuhkan orang lain. Percakapan itu, sendiri atau dengan orang tepercaya, lebih berharga daripada angkanya."
   }
 }

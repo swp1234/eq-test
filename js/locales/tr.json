@@ -156,5 +156,10 @@
     "stressCheck": "Stres Kontrolü",
     "attachmentStyle": "Bağlanma Stili",
     "hspTest": "HSP Testi"
+  },
+  "help": {
+    "title": "Puanlama nasıl işler, nasıl kullanılır",
+    "p1": "On sahnenin her biri 0 ile 3 puan verir, en fazla 30 olur. Dört sahne birinin ne hissettiğini, üçü nasıl karşılık vereceğinizi sorar, üçü de sizi bir çatışmanın ortasına koyar.",
+    "p2": "Kulağa en iyi geleni değil, gerçekten yapacağınızı seçin. Sonra duraksadığınız sahnelere dönüp karşınızdakinin neye ihtiyaç duyduğunu düşünün. Kendinizle ya da güvendiğiniz biriyle bu konuşma, sayıdan daha değerlidir."
   }
 }

@@ -156,5 +156,10 @@
     "stressCheck": "Verificação de Estresse",
     "attachmentStyle": "Estilo de Apego",
     "hspTest": "Teste HSP"
+  },
+  "help": {
+    "title": "Como a pontuação funciona e como usá-la",
+    "p1": "Cada uma das dez cenas vale de 0 a 3 pontos, com máximo de 30. Quatro perguntam o que alguém pode estar sentindo, três como você responderia e três colocam você no meio de um conflito.",
+    "p2": "Escolha o que você faria de verdade, não o que soa melhor. Depois, volte às cenas em que hesitou e pense no que a outra pessoa precisava. Essa conversa, consigo ou com alguém de confiança, vale mais do que o número."
   }
 }

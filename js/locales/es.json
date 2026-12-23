@@ -156,5 +156,10 @@
     "stressCheck": "Control de Estrés",
     "attachmentStyle": "Estilo de Apego",
     "hspTest": "Test HSP"
+  },
+  "help": {
+    "title": "Cómo se puntúa y cómo aprovecharlo",
+    "p1": "Cada una de las diez escenas da de 0 a 3 puntos, con un máximo de 30. Cuatro preguntan qué puede sentir alguien, tres cómo responderías y tres te ponen en medio de un conflicto.",
+    "p2": "Elige lo que harías de verdad, no lo que suena mejor. Después vuelve a las escenas en las que dudaste y piensa qué necesitaba la otra persona. Esa conversación, contigo o con alguien de confianza, vale más que el número."
   }
 }

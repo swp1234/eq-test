@@ -156,5 +156,10 @@
     "stressCheck": "Stress Check",
     "attachmentStyle": "Attachment Style",
     "hspTest": "HSP Test"
+  },
+  "help": {
+    "title": "How the scoring works and how to use it",
+    "p1": "Each of the ten scenes gives 0 to 3 points, so the most you can reach is 30. Four scenes ask what someone may be feeling, three ask how you would respond, and three put you in the middle of a conflict.",
+    "p2": "Answer with what you would actually do, not what sounds best. Afterwards, look at the scenes where you hesitated and ask what the other person may have needed. That conversation, alone or with someone you trust, is worth more than the number."
   }
 }

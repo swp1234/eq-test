@@ -156,5 +156,10 @@
     "stressCheck": "Stress-Check",
     "attachmentStyle": "Bindungsstil",
     "hspTest": "HSP-Test"
+  },
+  "help": {
+    "title": "So wird gezählt und so nutzt du es",
+    "p1": "Jede der zehn Szenen bringt 0 bis 3 Punkte, höchstens also 30. Vier fragen, was jemand fühlen könnte, drei, wie du reagieren würdest, und drei stellen dich mitten in einen Konflikt.",
+    "p2": "Wähle, was du wirklich tun würdest, nicht was am besten klingt. Schau danach auf die Szenen, bei denen du gezögert hast, und überlege, was die andere Person gebraucht hätte. Dieses Gespräch, allein oder mit einer Vertrauensperson, ist mehr wert als die Zahl."
   }
 }
