@@ -1,4 +1,4 @@
-const CACHE_NAME = 'eq-test-v3';
+const CACHE_NAME = 'eq-test-v4-love-theme';
 const APP_SCOPE = '/eq-test/';
 const ASSETS = [
   '/eq-test/',
