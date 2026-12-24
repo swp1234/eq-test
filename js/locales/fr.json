@@ -128,22 +128,13 @@
     "optD": "Accepter avec gratitude, reconnaître publiquement les efforts de votre ami, puis le contacter en privé avec une empathie sincère"
   },
   "feedback": {
-    "perfect": "Excellente perception émotionnelle !",
+    "perfect": "C’est ici la réponse à 3 points.",
     "good": "Bonne lecture !",
     "okay": "Pas mal, continuez d'observer !",
     "miss": "Question difficile !"
   },
-  "tips": {
-    "awareness": "Pratiquez un bilan émotionnel 3 fois par jour : faites une pause et nommez exactement ce que vous ressentez et pourquoi.",
-    "empathy": "En écoutant quelqu'un, concentrez-vous sur la compréhension de ses sentiments avant de formuler votre réponse.",
-    "social": "Dans les conflits, reconnaissez la perspective de l'autre avant de partager la vôtre.",
-    "regulation": "Quand des émotions fortes surgissent, prenez 3 respirations profondes avant de répondre. Cette petite pause change tout.",
-    "general": "Choisissez une réponse à essayer cette semaine et observez ce qui se passe."
-  },
   "result": {
     "dimTitle": "Répartition des points",
-    "tipsTitle": "Pistes de réflexion",
-    "personalTips": "Idées à essayer",
     "retry": "Réessayer",
     "moreTests": "Réflexions associées",
     "boundary": "Ce sont les points de 10 scénarios fixes, pas un niveau d’EQ mesuré ni un diagnostic.",
@@ -161,5 +152,152 @@
     "title": "Comment les points sont comptés et à quoi ils servent",
     "p1": "Chacune des dix scènes donne de 0 à 3 points, soit 30 au maximum. Quatre demandent ce qu’une personne peut ressentir, trois comment vous répondriez et trois vous placent au milieu d’un conflit.",
     "p2": "Choisissez ce que vous feriez vraiment, pas ce qui sonne le mieux. Revenez ensuite aux scènes où vous avez hésité et demandez-vous de quoi l’autre avait besoin. Cet échange, seul ou avec une personne de confiance, compte plus que le nombre."
+  },
+  "reading": {
+    "best": "Votre scène la mieux notée",
+    "worst": "La plus éloignée de la réponse à 3 points",
+    "odd": "La scène où vous avez pris une autre direction",
+    "try": "À essayer aujourd’hui",
+    "review": "Revoir les dix scènes",
+    "mine": "Votre réponse",
+    "top": "La réponse à 3 points de cette appli",
+    "why": "Les réponses à 3 points ont été choisies par la personne qui a créé cette appli. Selon votre relation et la situation, une autre réponse peut mieux convenir.",
+    "dimNote": "Chaque scène donne tous ses points à un domaine principal et la moitié, arrondie, à un second. C’est pourquoi la somme des quatre domaines ne correspond pas à votre total.",
+    "max": "Vous avez choisi la réponse à 3 points dans les dix scènes. Vous les avez donc vues comme la personne qui les a écrites, ce qui ne veut pas dire que toutes vos conversations se passent ainsi.",
+    "zero": "Vous avez choisi la réponse à 0 point dans les dix scènes. Cette appli et vous avez lu ces scènes de façon opposée, ce qui ne veut pas dire que vous ne savez pas comprendre les autres. Vous verrez plus bas où les deux lectures se séparent.",
+    "steady": "Dans chacune des trois parties, vous avez gardé une seule et même approche du début à la fin.",
+    "flat": "Les dix scènes ont rapporté le même nombre de points, il n’y en a donc pas une à mettre à part.",
+    "read": "Lire les autres",
+    "reply": "Dire quelque chose",
+    "conflict": "Gérer un conflit",
+    "names": {
+      "s1": "La femme qui crie puis pleure",
+      "s2": "Le garçon dont le sourire s’efface",
+      "s3": "Le manager et son téléphone",
+      "s4": "La visite de la grand-mère",
+      "s5": "L’examen raté",
+      "s6": "Les larmes après la rupture",
+      "s7": "La première grande présentation",
+      "s8": "L’idée qu’on vous a prise",
+      "s9": "La dispute dans l’équipe",
+      "s10": "L’ami qui n’a pas gagné"
+    },
+    "kinds": {
+      "feel": "Chercher ce qu’il y a derrière",
+      "suspect": "Soupçonner le pire",
+      "surface": "S’en tenir à ce qui se voit",
+      "care": "Reconnaître l’émotion",
+      "cheer": "Remonter le moral",
+      "fix": "Proposer une solution",
+      "both": "Tenir compte des deux côtés",
+      "push": "Mettre son avis en avant",
+      "hide": "Garder pour soi"
+    },
+    "heads": {
+      "feel": {
+        "care": "Vous avez surtout cherché l’émotion derrière le visage, et au moment de parler, c’est aussi elle que vous avez reconnue en premier.",
+        "cheer": "Vous avez surtout cherché l’émotion derrière le visage. Mais au moment de parler, les mots pour remonter le moral sont passés avant elle.",
+        "fix": "Vous avez surtout cherché l’émotion derrière le visage. Mais au moment de parler, la solution est passée avant l’émotion.",
+        "mixed": "Vous avez surtout cherché l’émotion derrière le visage. Au moment de parler, vous avez une fois reconnu l’émotion, une fois remonté le moral et une fois proposé une solution."
+      },
+      "suspect": {
+        "care": "Vous avez souvent soupçonné le pire, mais au moment de parler, vous avez commencé par ce que l’autre ressentait.",
+        "cheer": "Vous avez souvent soupçonné le pire, et face à une personne qui souffrait, vous avez d’abord cherché à alléger l’ambiance.",
+        "fix": "Vous avez souvent soupçonné le pire, et face à une personne qui souffrait, vous avez parlé de solutions avant de parler d’émotions.",
+        "mixed": "Vous avez souvent soupçonné le pire. Face à une personne qui souffrait, vous avez une fois reconnu l’émotion, une fois remonté le moral et une fois proposé une solution."
+      },
+      "surface": {
+        "care": "Vous avez plutôt lu ce qui se voyait, mais au moment de parler, vous avez commencé par l’émotion.",
+        "cheer": "Vous avez plutôt lu ce qui se voyait, et au moment de parler, vous avez remonté le moral plutôt que posé des questions.",
+        "fix": "Vous avez plutôt lu ce qui se voyait, et au moment de parler, vous avez tout de suite proposé une solution.",
+        "mixed": "Vous avez plutôt lu ce qui se voyait. Au moment de parler, vous avez une fois reconnu l’émotion, une fois remonté le moral et une fois proposé une solution."
+      },
+      "mixed": {
+        "care": "Votre façon de lire les autres a changé d’une scène à l’autre. Au moment de parler, vous avez quand même surtout commencé par l’émotion.",
+        "cheer": "Votre façon de lire les autres a changé d’une scène à l’autre. Au moment de parler, vous avez plutôt remonté le moral.",
+        "fix": "Votre façon de lire les autres a changé d’une scène à l’autre. Au moment de parler, vous avez plutôt proposé une solution.",
+        "mixed": "Ni votre lecture des autres ni vos réponses n’ont suivi une seule direction. Vous avez changé d’approche d’une scène à l’autre."
+      }
+    },
+    "clash": {
+      "both": "Dans les conflits, vous avez plus souvent tenu compte à la fois de votre position et de l’autre personne.",
+      "push": "Dans les conflits, vous avez plus souvent mis votre avis en avant.",
+      "hide": "Dans les conflits, vous avez plus souvent gardé pour vous ce que vous vouliez dire.",
+      "mixed": "Dans les trois conflits, vous avez une fois tenu compte des deux côtés, une fois mis votre avis en avant et une fois gardé le silence."
+    },
+    "tries": {
+      "suspect": "Quand un visage change, posez la question avant de deviner la raison : « Il se passe quelque chose ? Tu as l’air différent. »",
+      "surface": "Si un « ça va » sonne un peu faux, redemandez une fois : « Vraiment ? Tout à l’heure, ça n’avait pas l’air facile. »",
+      "cheer": "Avant de dire « ça va aller », ajoutez une petite phrase : « Ça a dû te faire mal. »",
+      "fix": "Même si vous voyez déjà une solution, demandez d’abord : « Tu veux des idées, ou tu préfères que je t’écoute ? »",
+      "push": "Avant de donner votre avis, redites celui de l’autre en une phrase : « Donc c’est surtout le délai qui t’inquiète, c’est ça ? »",
+      "hide": "Prenez une chose que vous avez gardée pour vous et dites-la simplement : « Ce qui s’est passé tout à l’heure m’a fait un peu de peine. On peut en parler deux minutes ? »",
+      "feel": "Quand vous croyez deviner une émotion, vérifiez : « Ça te gêne ? Je me trompe peut-être. »",
+      "care": "Après avoir reconnu l’émotion, ajoutez que vous êtes là : « Si tu veux en parler, je suis là. »",
+      "both": "Quand les deux côtés ont parlé, dites aussi la suite : « Alors commençons par ça, ensemble. »",
+      "max": "Repensez à une conversation d’aujourd’hui. De quelle réponse de ces scènes vos mots étaient-ils les plus proches ?"
+    },
+    "notes": {
+      "s1": {
+        "a": "Cette réponse voit les larmes comme une partie de la colère. Pour l’appli, il manque la peine contenue dans « Tu ne m’écoutes jamais ».",
+        "b": "Cette réponse relie les larmes qui suivent la colère à « Tu ne m’écoutes jamais ». Elle voit quelqu’un qui veut être entendu, plus que quelqu’un qui veut se disputer.",
+        "c": "Cette réponse voit les larmes comme une tactique. Rien dans la scène ne l’indique, et ses paroles ne sont alors plus entendues.",
+        "d": "Cette réponse remarque qu’il y a autre chose que la colère. Mais dire qu’elle ignore pourquoi, c’est passer à côté de la raison qu’elle donne elle-même."
+      },
+      "s2": {
+        "a": "Cette réponse prend le visage vide pour de l’impolitesse. Pour l’appli, elle oublie qu’il a quand même voulu dire merci.",
+        "b": "Cette réponse voit dans le sourire perdu un trop-plein d’émotion, pas un refus. Comme il n’a fait que recevoir, l’appli trouve la culpabilité plus proche.",
+        "c": "Cette réponse entend dans ce « merci » hésitant la gêne de n’avoir rien à offrir. Et le sourire disparaît justement après le cadeau.",
+        "d": "Cette réponse imagine qu’il est content en secret. C’est possible, mais pour l’appli cela n’explique pas tout à fait le visage vide et la voix qui s’éteint."
+      },
+      "s3": {
+        "a": "Cette réponse relie le téléphone au changement de visage. L’appli a donné plus de points à sa situation : en pleine réunion, il doit se contenir.",
+        "b": "Cette réponse dirige la colère vers la collègue. Pourtant, le visage a changé après le téléphone, et elle n’a fait que s’inquiéter.",
+        "c": "Cette réponse n’y voit rien d’important. Le téléphone est bien le déclencheur, mais l’ennui colle mal avec un visage qui inquiète la personne à côté.",
+        "d": "Cette réponse regarde moins la nouvelle que ce qu’il est en train de contenir. Elle voit aussi qu’il ne peut pas le montrer librement devant les autres."
+      },
+      "s4": {
+        "a": "Cette réponse lit ensemble le sourire nerveux et les mots de la grand-mère. C’est la plus proche de « Je vois que tu ne vas pas bien ».",
+        "b": "Cette réponse prend le sourire nerveux pour de l’agacement. Or la grand-mère exprime de l’inquiétude, pas une vexation.",
+        "c": "Cette réponse voit l’inquiétude de la grand-mère comme une invention. Mais la scène nous dit d’abord que le sourire de la fille était nerveux.",
+        "d": "Cette réponse voit que la fille n’a pas encore tout dit. L’appli a donné plus de points à la douleur cachée qu’à la nervosité."
+      },
+      "s5": {
+        "a": "Cette réponse veut redonner de l’élan et saute à la prochaine fois. « Ce n’est qu’un examen » peut laisser entendre qu’il n’y a pas de quoi être triste.",
+        "b": "Cette réponse va droit à quelque chose d’utile. Cela peut servir plus tard, mais sur le moment on entend facilement « tu as mal étudié ».",
+        "c": "Cette réponse nomme d’abord la frustration et laisse l’autre décider d’en parler ou non. Ni conseil ni pression : c’est ce qui lui vaut 3 points.",
+        "d": "Cette réponse reconnaît l’effort et accepte la déception. Elle est très proche de la réponse à 3 points, qui a un point de plus parce qu’elle propose d’être là."
+      },
+      "s6": {
+        "a": "Cette réponse promet que ça ira mieux. L’affection passe, mais « ne pleure pas » peut donner l’impression que les larmes sont une faute.",
+        "b": "Cette réponse veut rassurer en disant que tout le monde passe par là. Quand on n’arrive pas à arrêter de pleurer, on peut entendre que ce n’est pas grave.",
+        "c": "Cette réponse propose de sortir ensemble un moment. L’idée est gentille, mais elle ne dit rien des larmes elles-mêmes.",
+        "d": "Votre collègue s’excuse de pleurer, et cette réponse lui dit qu’il n’y a pas à s’excuser. Elle ne presse pas et elle reste."
+      },
+      "s7": {
+        "a": "Cette réponse montre de la confiance. Elle est chaleureuse, mais avec « ne réfléchis pas trop », la peur de tout gâcher reste entière.",
+        "b": "Dire qu’on a eu le trac aussi enlève un peu de gêne, puis on passe à quelque chose à faire ensemble. Il y a à la fois de l’empathie et de l’aide.",
+        "c": "Cette réponse pense d’abord au calendrier. Une personne qui tremble peut y entendre « tu n’es pas à la hauteur ».",
+        "d": "Cette réponse cherche à détendre par le rire. Entre proches, ça marche, mais une vraie inquiétude peut sembler balayée par une blague."
+      },
+      "s8": {
+        "a": "Cette réponse veut rétablir les choses sur-le-champ. La colère se comprend, mais devant tout le monde, on risque de retenir la dispute plus que l’idée.",
+        "b": "Cette réponse évite que la réunion tourne à la dispute, ce qui lui vaut 2 points. Mais personne ne sait que l’idée est de vous, et vous portez la rancœur en silence.",
+        "c": "Cette réponse règle la question en tête-à-tête et laisse une trace écrite au patron. Elle protège à la fois la dignité du collègue et votre part.",
+        "d": "Cette réponse rappelle avec légèreté que l’idée est de vous. C’est rapide et habile, mais l’appli l’a moins bien notée car elle procède par allusion au lieu d’en parler au collègue."
+      },
+      "s9": {
+        "a": "Cette réponse cherche surtout à finir vite. On gagne du temps, mais le côté qui n’est pas retenu risque de ne jamais savoir pourquoi.",
+        "b": "Cette réponse arrête tout par une décision de chef. Dans l’urgence, cela peut être nécessaire, mais ce qui inquiétait les deux personnes n’est jamais entendu.",
+        "c": "Cette réponse laisse retomber la tension, puis écoute chacun à son tour. L’appli a donné un point de plus à celle qui trouve ensuite un terrain commun et mène à une décision.",
+        "d": "Cette réponse reconnaît les deux avis et part des objectifs du projet pour voir où ils se rejoignent. Elle écoute et elle décide."
+      },
+      "s10": {
+        "a": "Cette réponse ne cache pas votre joie, et l’appli l’a apprécié. Mais si votre ami est censé être content, il lui devient difficile de dire sa peine.",
+        "b": "Cette réponse réduit votre joie pour ménager votre ami. Elle vient d’une attention, mais il peut y voir de la pitié, et vos efforts en sortent diminués.",
+        "c": "Cette réponse accepte le prix avec plaisir et prend des nouvelles de l’ami plus tard. L’appli a mieux classé celle qui salue ses efforts sur le moment, mais certains amis préfèrent cette discrétion.",
+        "d": "Cette réponse n’oublie ni votre joie, ni les efforts de votre ami, ni un échange à deux. L’appli lui a donné 3 points parce que les trois y sont."
+      }
+    }
   }
 }

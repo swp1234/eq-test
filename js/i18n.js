@@ -29,9 +29,11 @@ class I18n {
 
     async initialize() {
         try {
-            await this.loadTranslations(this.currentLang);
+            const own = await this.loadTranslations(this.currentLang);
             if (this.currentLang !== 'en') {
-                this.fallbackTranslations = await this.loadTranslations('en');
+                // English is only a spare, so the page does not wait for it unless the chosen language failed.
+                const spare = this.loadTranslations('en').then(data => { this.fallbackTranslations = data; });
+                if (!Object.keys(own).length) await spare;
             }
             this.initialized = true;
             this.updateUI();
@@ -45,7 +47,7 @@ class I18n {
     async loadTranslations(lang) {
         if (this.translations[lang]) return this.translations[lang];
         try {
-            const response = await fetch(`js/locales/${lang}.json`);
+            const response = await fetch(`js/locales/${lang}.json`, { cache: 'no-cache' });
             if (!response.ok) throw new Error(`Failed to load ${lang}.json`);
             const data = await response.json();
             this.translations[lang] = data;

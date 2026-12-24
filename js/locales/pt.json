@@ -128,22 +128,13 @@
     "optD": "Aceitar com gratidão, reconhecer publicamente o esforço do amigo e depois procurá-lo com empatia genuína"
   },
   "feedback": {
-    "perfect": "Excelente percepção emocional!",
+    "perfect": "Aqui, esta é a resposta de 3 pontos.",
     "good": "Boa leitura!",
     "okay": "Nada mal, continue observando!",
     "miss": "Questão difícil!"
   },
-  "tips": {
-    "awareness": "Pratique check-in emocional 3 vezes ao dia: pause e nomeie exatamente o que está sentindo e por quê.",
-    "empathy": "Ao ouvir alguém, foque em entender os sentimentos antes de formular sua resposta.",
-    "social": "Em conflitos, reconheça a perspectiva do outro antes de compartilhar a sua.",
-    "regulation": "Quando emoções fortes surgirem, faça 3 respirações profundas antes de responder. Essa pequena pausa muda tudo.",
-    "general": "Escolha uma resposta para testar nesta semana e observe o que acontece."
-  },
   "result": {
     "dimTitle": "Distribuição dos pontos",
-    "tipsTitle": "Sugestões de reflexão",
-    "personalTips": "Ideias para testar",
     "retry": "Tentar Novamente",
     "moreTests": "Reflexões relacionadas",
     "boundary": "São pontos de 10 cenários fixos, não um nível de EQ medido nem diagnóstico.",
@@ -161,5 +152,152 @@
     "title": "Como a pontuação funciona e como usá-la",
     "p1": "Cada uma das dez cenas vale de 0 a 3 pontos, com máximo de 30. Quatro perguntam o que alguém pode estar sentindo, três como você responderia e três colocam você no meio de um conflito.",
     "p2": "Escolha o que você faria de verdade, não o que soa melhor. Depois, volte às cenas em que hesitou e pense no que a outra pessoa precisava. Essa conversa, consigo ou com alguém de confiança, vale mais do que o número."
+  },
+  "reading": {
+    "best": "Sua cena com mais pontos",
+    "worst": "A mais distante da resposta de 3 pontos",
+    "odd": "A cena em que você foi por outro caminho",
+    "try": "Algo para tentar hoje",
+    "review": "Reveja as dez cenas",
+    "mine": "Sua resposta",
+    "top": "A resposta de 3 pontos deste app",
+    "why": "As respostas de 3 pontos foram escolhidas por quem criou este app. Dependendo da sua relação com a pessoa e da situação, outra resposta pode combinar mais.",
+    "dimNote": "Cada cena soma todos os pontos em uma área principal e metade, arredondada, em uma segunda. Por isso as quatro áreas juntas não dão o seu total.",
+    "max": "Você escolheu a resposta de 3 pontos nas dez cenas. Viu tudo do mesmo jeito que quem escreveu, e isso não quer dizer que toda conversa sua seja assim.",
+    "zero": "Você escolheu a resposta de 0 ponto nas dez cenas. Você e este app leram as cenas de formas opostas, e isso não quer dizer que você não saiba entender as pessoas. Mais abaixo dá para ver onde as duas leituras se separam.",
+    "steady": "Em cada uma das três partes, você usou sempre um único jeito de responder.",
+    "flat": "As dez cenas renderam os mesmos pontos, então não há uma para destacar.",
+    "read": "Ao ler as pessoas",
+    "reply": "Ao dizer algo",
+    "conflict": "Ao lidar com conflitos",
+    "names": {
+      "s1": "A mulher que grita e depois chora",
+      "s2": "O menino que para de sorrir",
+      "s3": "O gerente que olha o celular",
+      "s4": "A visita da avó",
+      "s5": "A prova perdida",
+      "s6": "O choro depois do término",
+      "s7": "A primeira grande apresentação",
+      "s8": "A ideia que tiraram de você",
+      "s9": "A discussão na equipe",
+      "s10": "O amigo que não ganhou"
+    },
+    "kinds": {
+      "feel": "Buscar o sentimento por trás",
+      "suspect": "Desconfiar do pior",
+      "surface": "Ficar no que se vê",
+      "care": "Acolher o sentimento",
+      "cheer": "Animar",
+      "fix": "Oferecer uma solução",
+      "both": "Cuidar dos dois lados",
+      "push": "Pôr sua posição na frente",
+      "hide": "Guardar para si"
+    },
+    "heads": {
+      "feel": {
+        "care": "Na maioria das vezes, você buscou o sentimento por trás do rosto e, na hora de falar, também começou por ele.",
+        "cheer": "Na maioria das vezes, você buscou o sentimento por trás do rosto. Mas, na hora de falar, as palavras de ânimo vieram antes dele.",
+        "fix": "Na maioria das vezes, você buscou o sentimento por trás do rosto. Mas, na hora de falar, a solução veio antes do sentimento.",
+        "mixed": "Na maioria das vezes, você buscou o sentimento por trás do rosto. Na hora de falar, acolheu uma vez, animou uma vez e ofereceu uma solução uma vez."
+      },
+      "suspect": {
+        "care": "Você desconfiou do pior com frequência, mas, na hora de falar, começou pelo que a outra pessoa sentia.",
+        "cheer": "Você desconfiou do pior com frequência e, com quem estava sofrendo, tentou primeiro deixar o clima mais leve.",
+        "fix": "Você desconfiou do pior com frequência e, com quem estava sofrendo, falou de soluções antes de falar de sentimentos.",
+        "mixed": "Você desconfiou do pior com frequência. Com quem estava sofrendo, acolheu uma vez, animou uma vez e ofereceu uma solução uma vez."
+      },
+      "surface": {
+        "care": "Você ficou mais no que dava para ver, mas, na hora de falar, começou pelo sentimento.",
+        "cheer": "Você ficou mais no que dava para ver e, na hora de falar, animou em vez de perguntar mais.",
+        "fix": "Você ficou mais no que dava para ver e, na hora de falar, foi direto para a solução.",
+        "mixed": "Você ficou mais no que dava para ver. Na hora de falar, acolheu uma vez, animou uma vez e ofereceu uma solução uma vez."
+      },
+      "mixed": {
+        "care": "Seu jeito de ler as pessoas mudou de cena para cena. Mesmo assim, na hora de falar, você quase sempre começou pelo sentimento.",
+        "cheer": "Seu jeito de ler as pessoas mudou de cena para cena. Na hora de falar, você tendeu a animar.",
+        "fix": "Seu jeito de ler as pessoas mudou de cena para cena. Na hora de falar, você tendeu a oferecer uma solução.",
+        "mixed": "Nem ao ler as pessoas nem ao falar você seguiu uma direção só. Sua escolha mudou de cena para cena."
+      }
+    },
+    "clash": {
+      "both": "Nos conflitos, você cuidou mais vezes da sua posição e da outra pessoa ao mesmo tempo.",
+      "push": "Nos conflitos, você pôs mais vezes a sua posição na frente.",
+      "hide": "Nos conflitos, você guardou mais vezes para si o que queria dizer.",
+      "mixed": "Nos três conflitos, você cuidou dos dois lados uma vez, pôs sua posição na frente uma vez e se calou uma vez."
+    },
+    "tries": {
+      "suspect": "Quando o rosto de alguém mudar, pergunte antes de adivinhar o motivo: “Aconteceu alguma coisa? Você parece diferente.”",
+      "surface": "Se um “estou bem” soar meio estranho, pergunte mais uma vez: “Tem certeza? Agora há pouco parecia difícil para você.”",
+      "cheer": "Antes de dizer “vai ficar tudo bem”, coloque uma frase curta na frente: “Isso deve ter doído.”",
+      "fix": "Mesmo que já veja uma saída, pergunte primeiro: “Quer ideias ou prefere que eu só escute?”",
+      "push": "Antes de dar sua opinião, repita a do outro em uma frase: “Então o que mais te preocupa é o prazo, né?”",
+      "hide": "Pegue uma coisa que você engoliu e diga de um jeito simples: “Aquilo de antes me chateou um pouco. Podemos conversar um minuto?”",
+      "feel": "Quando achar que sabe o que alguém sente, confirme: “Você ficou sem graça com isso? Talvez seja só impressão minha.”",
+      "care": "Depois de acolher o sentimento, diga também que está por perto: “Se quiser conversar, estou aqui.”",
+      "both": "Quando os dois lados tiverem falado, diga também o próximo passo: “Então vamos começar juntos por isto.”",
+      "max": "Lembre de uma conversa que você teve hoje. De qual resposta destas cenas a sua fala ficou mais perto?"
+    },
+    "notes": {
+      "s1": {
+        "a": "Esta resposta vê as lágrimas como parte da raiva. Para o app, ficou de fora a mágoa que existe em “Você nunca me ouve”.",
+        "b": "Esta resposta liga as lágrimas que vêm depois da raiva a “Você nunca me ouve”. Ela enxerga alguém que quer ser ouvida, mais do que alguém que quer brigar.",
+        "c": "Esta resposta vê as lágrimas como tática. Nada na cena aponta para isso, e assim as palavras dela deixam de ser ouvidas.",
+        "d": "Esta resposta percebe que há algo além da raiva. Mas achar que ela não sabe o motivo é passar por cima do motivo que ela mesma diz."
+      },
+      "s2": {
+        "a": "Esta resposta vê o rosto vazio como grosseria. Para o app, ela esquece que ele ainda tentou agradecer.",
+        "b": "Esta resposta vê no sorriso que some um excesso de emoção, não uma recusa. Como ele só recebeu, o app achou a culpa mais próxima.",
+        "c": "Esta resposta ouve naquele “obrigado” pela metade a culpa de não ter nada para dar. E o sorriso some justamente depois do presente.",
+        "d": "Esta resposta acha que no fundo ele está contente. Pode ser, mas para o app isso não explica bem o rosto vazio e a voz que vai sumindo."
+      },
+      "s3": {
+        "a": "Esta resposta liga o celular à mudança no rosto. O app deu mais pontos à situação dele: está em reunião e precisa se conter.",
+        "b": "Esta resposta dirige a irritação à colega. Mas o rosto mudou depois do celular, e ela só ficou preocupada.",
+        "c": "Esta resposta acha que não foi nada. O celular foi mesmo o gatilho, mas o tédio não combina com um rosto que preocupa quem está ao lado.",
+        "d": "Esta resposta olha menos para a notícia e mais para o que ele está segurando. Também percebe que, na frente dos outros, ele não pode mostrar isso livremente."
+      },
+      "s4": {
+        "a": "Esta resposta lê juntos o sorriso nervoso e as palavras da avó. É a mais próxima de “Eu posso ver que você não está bem”.",
+        "b": "Esta resposta vê o sorriso nervoso como incômodo com a visita. Só que a avó fala de preocupação, não de ofensa.",
+        "c": "Esta resposta vê a preocupação da avó como imaginação. Mas a cena conta antes que o sorriso da filha era nervoso.",
+        "d": "Esta resposta percebe que a filha ainda não disse alguma coisa. O app deu mais pontos à dor escondida do que ao nervosismo."
+      },
+      "s5": {
+        "a": "Esta resposta quer dar força e pula para a próxima vez. “É só uma prova” pode soar como se não houvesse motivo para ficar mal.",
+        "b": "Esta resposta vai direto a algo útil. Mais tarde pode ajudar, mas agora é fácil ouvir “você estudou errado”.",
+        "c": "Esta resposta diz primeiro a frustração e deixa seu amigo decidir se quer conversar. Sem conselho e sem pressa, por isso ganhou 3 pontos.",
+        "d": "Esta resposta reconhece o esforço e deixa espaço para a decepção. Está muito perto da de 3 pontos, que tem um a mais por oferecer companhia."
+      },
+      "s6": {
+        "a": "Esta resposta promete que vem coisa melhor. O carinho chega, mas “não chore” pode fazer parecer que chorar é errado.",
+        "b": "Esta resposta tenta acalmar dizendo que todo mundo passa por isso. Para quem não consegue parar de chorar, pode soar como se não fosse nada.",
+        "c": "Esta resposta convida para sair um pouco juntos. É uma ideia gentil, mas não diz nada sobre o choro.",
+        "d": "Alguém pede desculpa por chorar, e esta resposta diz que não precisa se desculpar. Ela não apressa e fica por perto."
+      },
+      "s7": {
+        "a": "Esta resposta mostra confiança. É calorosa, mas só com “não pensa muito” o medo de estragar tudo continua ali.",
+        "b": "Contar que você também ficou nervoso tira um pouco da vergonha, e depois vem algo para fazer juntos. Tem empatia e tem ajuda.",
+        "c": "Esta resposta pensa primeiro na data. Para quem está tremendo, pode soar como “você não está pronto”.",
+        "d": "Esta resposta tenta soltar a tensão com uma risada. Entre pessoas próximas funciona, mas uma preocupação séria pode parecer tratada como piada."
+      },
+      "s8": {
+        "a": "Esta resposta quer acertar as coisas na hora. A raiva faz sentido, mas na frente de todos a briga pode ficar mais na memória do que a ideia.",
+        "b": "Esta resposta não deixa a reunião virar briga, e por isso o app deu 2 pontos. Mas ninguém fica sabendo que a ideia era sua, e você carrega o rancor sem ninguém.",
+        "c": "Esta resposta conversa em particular com o colega e deixa um registro para o chefe. Protege a dignidade dele e também a sua parte.",
+        "d": "Esta resposta lembra com leveza que a ideia é sua. É rápida e esperta, mas o app deu menos pontos porque ela insinua em vez de resolver com o colega."
+      },
+      "s9": {
+        "a": "Esta resposta se concentra em acabar logo. Poupa tempo, mas o lado que não foi escolhido pode nunca saber por quê.",
+        "b": "Esta resposta encerra tudo com uma decisão de líder. Na pressa pode ser necessário, mas o que preocupava os dois fica sem ser ouvido.",
+        "c": "Esta resposta deixa a poeira baixar e depois ouve um de cada vez. O app deu um ponto a mais para quem, depois disso, acha o ponto em comum e chega a uma decisão.",
+        "d": "Esta resposta reconhece as duas visões e usa os objetivos do projeto para ver onde elas se encontram. Ouve e decide ao mesmo tempo."
+      },
+      "s10": {
+        "a": "Esta resposta não esconde a sua alegria, e o app gostou disso. Mas, se o amigo tem que ficar feliz, fica difícil para ele dizer que está mal.",
+        "b": "Esta resposta encolhe a sua alegria por causa do amigo. Vem do cuidado, mas ele pode sentir como pena, e o seu esforço também fica menor.",
+        "c": "Esta resposta recebe o prêmio com alegria e procura o amigo depois. O app pôs mais alto reconhecer o esforço dele na hora, mas há amigos que gostam mais desse jeito discreto.",
+        "d": "Esta resposta não deixa de fora a sua alegria, nem o esforço do amigo, nem uma conversa entre os dois. O app deu 3 pontos por ter as três coisas."
+      }
+    }
   }
 }

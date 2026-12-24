@@ -128,22 +128,13 @@
     "optD": "Terima dengan rasa syukur, akui usaha teman di depan umum, lalu hubungi dengan empati tulus secara pribadi"
   },
   "feedback": {
-    "perfect": "Wawasan emosional luar biasa!",
+    "perfect": "Di sini, inilah jawaban 3 poinnya.",
     "good": "Bacaan bagus!",
     "okay": "Lumayan, terus amati!",
     "miss": "Pertanyaan tricky!"
   },
-  "tips": {
-    "awareness": "Latih cek emosi 3 kali sehari: berhenti dan sebutkan persis apa yang Anda rasakan dan mengapa.",
-    "empathy": "Saat mendengarkan seseorang, fokus memahami perasaan mereka sebelum menyusun respons.",
-    "social": "Dalam konflik, akui perspektif orang lain sebelum menyampaikan pandangan Anda.",
-    "regulation": "Saat emosi kuat muncul, tarik 3 napas dalam sebelum merespons. Jeda kecil ini mengubah segalanya.",
-    "general": "Pilih satu respons untuk dicoba minggu ini dan amati apa yang terjadi."
-  },
   "result": {
     "dimTitle": "Distribusi poin skenario",
-    "tipsTitle": "Pemantik refleksi",
-    "personalTips": "Ide untuk dicoba",
     "retry": "Coba Lagi",
     "moreTests": "Refleksi terkait",
     "boundary": "Ini adalah poin dari 10 skenario tetap, bukan tingkat EQ terukur atau diagnosis.",
@@ -161,5 +152,152 @@
     "title": "Cara penilaian dan cara memakainya",
     "p1": "Setiap adegan dari sepuluh bernilai 0 sampai 3 poin, jadi maksimal 30. Empat adegan menanyakan perasaan seseorang, tiga menanyakan respons Anda, dan tiga menempatkan Anda di tengah konflik.",
     "p2": "Pilih yang benar-benar akan Anda lakukan, bukan yang terdengar paling baik. Setelah itu, lihat adegan yang membuat Anda ragu dan pikirkan apa yang dibutuhkan orang lain. Percakapan itu, sendiri atau dengan orang tepercaya, lebih berharga daripada angkanya."
+  },
+  "reading": {
+    "best": "Adegan dengan poin tertinggi",
+    "worst": "Paling jauh dari jawaban 3 poin",
+    "odd": "Adegan saat Anda memilih arah lain",
+    "try": "Coba hari ini",
+    "review": "Lihat lagi sepuluh adegan",
+    "mine": "Jawaban Anda",
+    "top": "Jawaban 3 poin menurut aplikasi ini",
+    "why": "Jawaban 3 poin ditentukan oleh pembuat aplikasi ini. Tergantung hubungan Anda dengan orangnya dan situasinya, jawaban lain bisa saja lebih pas.",
+    "dimNote": "Setiap adegan menambah poin penuh ke satu area utama dan setengahnya, dibulatkan, ke area kedua. Karena itu jumlah keempat area tidak sama dengan total Anda.",
+    "max": "Anda memilih jawaban 3 poin di semua sepuluh adegan. Artinya Anda melihatnya seperti si pembuat, bukan berarti semua percakapan nyata Anda selalu begini.",
+    "zero": "Anda memilih jawaban 0 poin di semua sepuluh adegan. Anda dan aplikasi ini membacanya secara berlawanan, bukan berarti Anda tidak bisa memahami orang. Di bawah terlihat di mana keduanya berbeda.",
+    "steady": "Di setiap bagian dari ketiganya, Anda terus memakai satu cara yang sama.",
+    "flat": "Kesepuluh adegan mendapat poin yang sama, jadi tidak ada yang ditonjolkan.",
+    "read": "Saat membaca orang",
+    "reply": "Saat berbicara",
+    "conflict": "Saat ada konflik",
+    "names": {
+      "s1": "Perempuan yang marah lalu menangis",
+      "s2": "Anak yang senyumnya hilang",
+      "s3": "Manajer yang melihat ponsel",
+      "s4": "Kunjungan nenek",
+      "s5": "Teman yang gagal ujian",
+      "s6": "Rekan yang menangis setelah putus",
+      "s7": "Karyawan baru sebelum presentasi",
+      "s8": "Rekan yang mengambil ide Anda",
+      "s9": "Dua anggota tim yang berdebat",
+      "s10": "Teman yang tidak menang"
+    },
+    "kinds": {
+      "feel": "Mencari perasaan di baliknya",
+      "suspect": "Menduga yang buruk",
+      "surface": "Membaca yang tampak saja",
+      "care": "Mengakui perasaannya",
+      "cheer": "Menyemangati",
+      "fix": "Langsung memberi solusi",
+      "both": "Menjaga kedua pihak",
+      "push": "Mendahulukan pendapat sendiri",
+      "hide": "Memendam sendiri"
+    },
+    "heads": {
+      "feel": {
+        "care": "Anda lebih sering mencari perasaan di balik raut wajah, dan saat berbicara pun Anda mulai dengan mengakui perasaan itu.",
+        "cheer": "Anda lebih sering mencari perasaan di balik raut wajah. Namun saat berbicara, kata penyemangat keluar lebih dulu daripada perasaan itu.",
+        "fix": "Anda lebih sering mencari perasaan di balik raut wajah. Namun saat berbicara, solusi keluar lebih dulu daripada perasaan itu.",
+        "mixed": "Anda lebih sering mencari perasaan di balik raut wajah. Saat berbicara, Anda sekali mengakui perasaan, sekali menyemangati, dan sekali memberi solusi."
+      },
+      "suspect": {
+        "care": "Anda sering menduga yang buruk, tetapi saat berbicara Anda justru mulai dari perasaan orangnya.",
+        "cheer": "Anda sering menduga yang buruk, dan kepada orang yang sedang sedih Anda lebih dulu mencoba mencairkan suasana.",
+        "fix": "Anda sering menduga yang buruk, dan kepada orang yang sedang sedih Anda lebih dulu bicara solusi daripada perasaan.",
+        "mixed": "Anda sering menduga yang buruk. Kepada orang yang sedang sedih, Anda sekali mengakui perasaan, sekali menyemangati, dan sekali memberi solusi."
+      },
+      "surface": {
+        "care": "Anda cenderung membaca yang tampak saja, tetapi saat berbicara Anda mulai dari perasaannya.",
+        "cheer": "Anda cenderung membaca yang tampak saja, dan saat berbicara Anda menyemangati, bukan bertanya lebih jauh.",
+        "fix": "Anda cenderung membaca yang tampak saja, dan saat berbicara Anda langsung menuju solusi.",
+        "mixed": "Anda cenderung membaca yang tampak saja. Saat berbicara, Anda sekali mengakui perasaan, sekali menyemangati, dan sekali memberi solusi."
+      },
+      "mixed": {
+        "care": "Cara Anda membaca orang berbeda-beda di tiap adegan. Meski begitu, saat berbicara Anda lebih sering mulai dari perasaannya.",
+        "cheer": "Cara Anda membaca orang berbeda-beda di tiap adegan. Saat berbicara, Anda cenderung menyemangati.",
+        "fix": "Cara Anda membaca orang berbeda-beda di tiap adegan. Saat berbicara, Anda cenderung langsung memberi solusi.",
+        "mixed": "Baik saat membaca orang maupun saat berbicara, Anda tidak condong ke satu cara. Pilihan Anda berganti di tiap adegan."
+      }
+    },
+    "clash": {
+      "both": "Saat ada konflik, Anda lebih sering menjaga posisi Anda sekaligus orang lain.",
+      "push": "Saat ada konflik, Anda lebih sering mendahulukan pendapat sendiri.",
+      "hide": "Saat ada konflik, Anda lebih sering memendam apa yang ingin dikatakan.",
+      "mixed": "Di tiga konflik itu, Anda sekali menjaga kedua pihak, sekali mendahulukan pendapat sendiri, dan sekali memendamnya."
+    },
+    "tries": {
+      "suspect": "Saat raut wajah seseorang berubah, tanyakan dulu sebelum menebak sebabnya: “Ada apa? Kamu kelihatan beda.”",
+      "surface": "Kalau “aku nggak apa-apa” terdengar janggal, tanyakan sekali lagi: “Beneran? Tadi kamu kelihatan berat.”",
+      "cheer": "Sebelum bilang “pasti baik-baik saja”, tambahkan satu kalimat pendek: “Pasti sedih, ya.”",
+      "fix": "Meski sudah terpikir solusinya, tanyakan dulu: “Mau cari jalan keluar bareng, atau aku dengarkan saja?”",
+      "push": "Sebelum menyampaikan pendapat, ulangi maksud lawan bicara dalam satu kalimat: “Jadi yang paling kamu khawatirkan jadwalnya, ya?”",
+      "hide": "Ambil satu hal yang Anda pendam, lalu katakan dengan ringan: “Soal yang tadi, aku agak sedih. Bisa ngobrol sebentar?”",
+      "feel": "Kalau merasa tahu perasaan seseorang, pastikan dulu: “Kamu merasa nggak enak, ya? Mungkin aku salah.”",
+      "care": "Setelah mengakui perasaannya, katakan juga bahwa Anda ada: “Kalau mau cerita, aku di sini.”",
+      "both": "Setelah kedua pihak bicara, sebutkan juga langkah berikutnya: “Kalau begitu, kita mulai dari ini bareng-bareng.”",
+      "max": "Ingat satu percakapan Anda hari ini. Ucapan Anda waktu itu paling dekat dengan jawaban yang mana di adegan-adegan ini?"
+    },
+    "notes": {
+      "s1": {
+        "a": "Jawaban ini menganggap air mata sebagai bagian dari marah. Menurut aplikasi ini, rasa sedih dalam “Kamu tidak pernah mendengarkan aku” jadi terlewat.",
+        "b": "Jawaban ini menghubungkan air mata setelah marah dengan “Kamu tidak pernah mendengarkan aku”. Yang terlihat adalah orang yang ingin didengar, bukan yang ingin bertengkar.",
+        "c": "Jawaban ini menganggap air mata sebagai siasat. Tidak ada petunjuk ke sana di adegan ini, dan kata-katanya jadi tidak terdengar.",
+        "d": "Jawaban ini menangkap bahwa ada yang lain selain marah. Namun menganggap dia tidak tahu sebabnya berarti melewatkan sebab yang dia ucapkan sendiri."
+      },
+      "s2": {
+        "a": "Jawaban ini menganggap wajah kosong itu tidak sopan. Menurut aplikasi ini, usahanya untuk tetap berterima kasih jadi terlewat.",
+        "b": "Jawaban ini melihat senyum yang hilang sebagai perasaan yang meluap, bukan penolakan. Karena dia hanya menerima, aplikasi ini menilai rasa bersalah lebih dekat.",
+        "c": "Jawaban ini mendengar rasa bersalah karena tidak membawa apa-apa dalam “terima kasih” yang menggantung itu. Senyumnya pun hilang tepat setelah menerima hadiah.",
+        "d": "Jawaban ini mengira dia sebenarnya senang. Bisa saja, tetapi menurut aplikasi ini itu kurang menjelaskan wajah kosong dan suara yang menggantung."
+      },
+      "s3": {
+        "a": "Jawaban ini menghubungkan ponsel dengan perubahan wajahnya. Aplikasi ini memberi poin lebih pada posisinya: sedang rapat dan harus menahan perasaan.",
+        "b": "Jawaban ini mengarahkan kemarahan ke rekannya. Padahal wajahnya berubah setelah melihat ponsel, dan rekannya hanya khawatir.",
+        "c": "Jawaban ini menganggapnya bukan apa-apa. Pemicunya memang ponsel, tetapi rasa bosan kurang cocok dengan wajah yang membuat orang di sebelahnya khawatir.",
+        "d": "Jawaban ini lebih melihat apa yang sedang dia tahan daripada isi beritanya. Terbaca juga bahwa dia tidak bebas menunjukkannya di depan orang."
+      },
+      "s4": {
+        "a": "Jawaban ini membaca senyum gugup dan ucapan nenek bersama-sama. Inilah yang paling dekat dengan “Nenek tahu kamu sedang tidak baik-baik saja”.",
+        "b": "Jawaban ini membaca senyum gugup sebagai rasa terganggu. Padahal yang diucapkan nenek adalah rasa khawatir, bukan tersinggung.",
+        "c": "Jawaban ini menganggap kekhawatiran nenek hanya bayangan. Padahal adegannya lebih dulu memberi tahu bahwa senyum putrinya gugup.",
+        "d": "Jawaban ini menangkap bahwa ada yang belum dikatakan putrinya. Aplikasi ini memberi poin lebih pada rasa sakit yang disembunyikan daripada rasa gugup."
+      },
+      "s5": {
+        "a": "Jawaban ini ingin memberi semangat dan langsung bicara soal ujian berikutnya. “Cuma satu ujian” bisa terdengar seperti tidak ada alasan untuk sedih.",
+        "b": "Jawaban ini langsung memberi sesuatu yang berguna. Nanti bisa membantu, tetapi saat ini mudah terdengar seperti “cara belajarmu salah”.",
+        "c": "Jawaban ini menyebut rasa kecewanya dulu dan membiarkan teman memilih mau cerita atau tidak. Tanpa nasihat dan tanpa mendesak, itu sebabnya 3 poin.",
+        "d": "Jawaban ini mengakui usahanya dan membolehkan rasa kecewa. Sangat dekat dengan jawaban 3 poin, yang mendapat satu poin lebih karena menawarkan untuk menemani."
+      },
+      "s6": {
+        "a": "Jawaban ini menjanjikan yang lebih baik nanti. Perhatiannya sampai, tetapi “jangan nangis” bisa membuat menangis terasa salah.",
+        "b": "Jawaban ini ingin menenangkan dengan bilang semua orang mengalaminya. Bagi yang tidak bisa berhenti menangis, itu bisa terdengar seperti bukan masalah besar.",
+        "c": "Jawaban ini mengajak pergi sebentar bersama. Ajakan yang baik, tetapi tidak menyinggung tangisnya sama sekali.",
+        "d": "Rekan Anda minta maaf karena menangis, dan jawaban ini seakan berkata tidak perlu minta maaf. Tidak mendesak dan tetap menemani."
+      },
+      "s7": {
+        "a": "Jawaban ini menunjukkan rasa percaya. Hangat, tetapi “jangan terlalu mikir” membiarkan rasa takut gagal tetap di tempatnya.",
+        "b": "Mengaku pernah gugup juga membuat rasa malunya berkurang, lalu dilanjutkan dengan sesuatu yang dikerjakan bersama. Ada empati, ada bantuan.",
+        "c": "Jawaban ini lebih dulu memikirkan jadwal. Bagi orang yang sedang gemetar, itu bisa terdengar seperti “kamu belum mampu”.",
+        "d": "Jawaban ini mencoba melepas tegang dengan tawa. Di antara teman dekat bisa berhasil, tetapi kekhawatiran yang serius bisa terasa dijadikan lelucon."
+      },
+      "s8": {
+        "a": "Jawaban ini ingin meluruskannya saat itu juga. Marah itu wajar, tetapi di depan semua orang yang diingat bisa jadi pertengkarannya, bukan idenya.",
+        "b": "Jawaban ini tidak menjadikan rapat sebagai pertengkaran, dan untuk itu aplikasi ini memberi 2 poin. Namun tidak ada yang tahu itu ide Anda, dan rasa kesalnya Anda tanggung sendiri.",
+        "c": "Jawaban ini bicara berdua dengan rekan itu dan memberi catatan kepada bos. Harga diri rekan dan bagian Anda sama-sama terjaga.",
+        "d": "Jawaban ini dengan ringan memberi tahu bahwa itu ide Anda. Cepat dan cerdik, tetapi aplikasi ini memberi poin rendah karena hanya menyindir, bukan membicarakannya dengan rekan itu."
+      },
+      "s9": {
+        "a": "Jawaban ini berfokus mengakhiri debat dengan cepat. Hemat waktu, tetapi pihak yang tidak dipilih mungkin tidak pernah tahu alasannya.",
+        "b": "Jawaban ini menghentikan keadaan dengan keputusan pemimpin. Kalau mendesak bisa saja perlu, tetapi apa yang dikhawatirkan keduanya tidak sempat terdengar.",
+        "c": "Jawaban ini menunggu suasana reda lalu mendengarkan keduanya bergantian. Aplikasi ini memberi satu poin lebih jika setelah itu juga dicari titik temu sampai ada keputusan.",
+        "d": "Jawaban ini mengakui kedua pendapat dan memakai tujuan proyek untuk mencari titik temunya. Mendengar dan memutuskan berjalan bersama."
+      },
+      "s10": {
+        "a": "Jawaban ini tidak menyembunyikan rasa senang Anda, dan aplikasi ini menyukainya. Namun kalau teman harus ikut senang, dia jadi sulit bilang bahwa dia sedih.",
+        "b": "Jawaban ini mengecilkan rasa senang Anda demi teman. Niatnya baik, tetapi teman bisa merasa dikasihani, dan usaha Anda sendiri ikut mengecil.",
+        "c": "Jawaban ini menerima penghargaan dengan senang, lalu menanyakan kabar teman belakangan. Aplikasi ini menilai lebih tinggi jika usaha teman disebut saat itu juga, tetapi ada juga teman yang lebih suka perhatian yang tenang begini.",
+        "d": "Jawaban ini tidak melewatkan rasa senang Anda, usaha teman, maupun obrolan berdua. Karena ketiganya ada, aplikasi ini memberi 3 poin."
+      }
+    }
   }
 }

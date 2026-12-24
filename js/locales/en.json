@@ -128,22 +128,13 @@
     "optD": "Accept the award with gratitude, publicly acknowledge your friend's effort, and privately reach out with genuine empathy"
   },
   "feedback": {
-    "perfect": "Excellent emotional insight!",
+    "perfect": "This is the 3-point answer here.",
     "good": "Good reading!",
     "okay": "Not bad, keep observing!",
     "miss": "Tricky one!"
   },
-  "tips": {
-    "awareness": "Practice a daily emotion check-in: pause 3 times a day and name exactly what you're feeling and why.",
-    "empathy": "When listening to someone, focus fully on understanding their feelings before forming your response.",
-    "social": "In conflicts, acknowledge the other person's perspective first before sharing your own view.",
-    "regulation": "When strong emotions arise, take 3 deep breaths before responding. This small pause changes everything.",
-    "general": "Choose one response you want to try this week and notice what happens."
-  },
   "result": {
     "dimTitle": "Scenario point distribution",
-    "tipsTitle": "Reflection prompts",
-    "personalTips": "Ideas to try",
     "retry": "Try Again",
     "moreTests": "Related reflections",
     "boundary": "These are points from 10 fixed scenarios, not a measured EQ level or diagnosis.",
@@ -161,5 +152,152 @@
     "title": "How the scoring works and how to use it",
     "p1": "Each of the ten scenes gives 0 to 3 points, so the most you can reach is 30. Four scenes ask what someone may be feeling, three ask how you would respond, and three put you in the middle of a conflict.",
     "p2": "Answer with what you would actually do, not what sounds best. Afterwards, look at the scenes where you hesitated and ask what the other person may have needed. That conversation, alone or with someone you trust, is worth more than the number."
+  },
+  "reading": {
+    "best": "Your highest-scoring scene",
+    "worst": "Furthest from the 3-point answer",
+    "odd": "The scene where you went another way",
+    "try": "One thing to try today",
+    "review": "Look back at all ten scenes",
+    "mine": "Your answer",
+    "top": "This app's 3-point answer",
+    "why": "The person who made this app chose the 3-point answers. Depending on who you are talking to and what is going on, another answer may fit better.",
+    "dimNote": "Each scene adds its full points to a main area and half, rounded, to a second one. That is why the four areas do not add up to your total.",
+    "max": "You picked the 3-point answer in all ten scenes. You saw them the way the author did. It does not mean every real conversation goes like this.",
+    "zero": "You picked the 0-point answer in all ten scenes. You and this app read them in opposite ways, which does not mean you cannot read people. Below you can see where the two readings split.",
+    "steady": "Within each of the three parts, you stuck to a single approach throughout.",
+    "flat": "All ten scenes earned the same points, so there is no highest or furthest scene to single out.",
+    "read": "Reading people",
+    "reply": "Saying something",
+    "conflict": "Handling conflict",
+    "names": {
+      "s1": "The woman who shouts, then cries",
+      "s2": "The boy whose smile fades",
+      "s3": "The manager checking his phone",
+      "s4": "The grandmother's visit",
+      "s5": "The friend who failed an exam",
+      "s6": "The colleague crying after a breakup",
+      "s7": "The newcomer before a presentation",
+      "s8": "The coworker who took your idea",
+      "s9": "Two teammates arguing",
+      "s10": "The friend who didn't win"
+    },
+    "kinds": {
+      "feel": "Looking for the feeling underneath",
+      "suspect": "Suspecting something negative",
+      "surface": "Taking things at face value",
+      "care": "Naming the feeling",
+      "cheer": "Cheering up",
+      "fix": "Offering a fix",
+      "both": "Looking after both sides",
+      "push": "Putting your view first",
+      "hide": "Keeping it to yourself"
+    },
+    "heads": {
+      "feel": {
+        "care": "You mostly looked for the feeling behind the face, and when it was your turn to speak you named that feeling first.",
+        "cheer": "You mostly looked for the feeling behind the face. When it was your turn to speak, though, cheering up came before that feeling.",
+        "fix": "You mostly looked for the feeling behind the face. When it was your turn to speak, though, you went for a fix before the feeling.",
+        "mixed": "You mostly looked for the feeling behind the face. When it was your turn to speak, you named the feeling once, cheered up once and offered a fix once."
+      },
+      "suspect": {
+        "care": "You often suspected something negative behind the scene, yet when it was your turn to speak you started with the other person's feeling.",
+        "cheer": "You often suspected something negative behind the scene, and with someone who was hurting you reached for words that lighten the mood.",
+        "fix": "You often suspected something negative behind the scene, and with someone who was hurting you talked about fixes before feelings.",
+        "mixed": "You often suspected something negative behind the scene. With people who were hurting, you named the feeling once, cheered up once and offered a fix once."
+      },
+      "surface": {
+        "care": "You tended to take people at face value, yet when it was your turn to speak you started with how they felt.",
+        "cheer": "You tended to take people at face value, and when it was your turn to speak you cheered them up rather than asking more.",
+        "fix": "You tended to take people at face value, and when it was your turn to speak you moved straight on to a fix.",
+        "mixed": "You tended to take people at face value. When it was your turn to speak, you named the feeling once, cheered up once and offered a fix once."
+      },
+      "mixed": {
+        "care": "How you read people was split from scene to scene. When it was your turn to speak, you still mostly started with the feeling.",
+        "cheer": "How you read people was split from scene to scene. When it was your turn to speak, you leaned towards cheering up.",
+        "fix": "How you read people was split from scene to scene. When it was your turn to speak, you leaned towards offering a fix.",
+        "mixed": "Neither your reading of people nor your replies settled on one approach. You changed it from scene to scene."
+      }
+    },
+    "clash": {
+      "both": "In conflict, you more often looked after your own position and the other person's together.",
+      "push": "In conflict, you more often put your own view first.",
+      "hide": "In conflict, you more often kept what you wanted to say to yourself.",
+      "mixed": "In the three conflicts, you looked after both sides once, put your view first once and held back once."
+    },
+    "tries": {
+      "suspect": "When someone's face changes, ask before you guess why. \"Is something up? You look a bit different.\"",
+      "surface": "If \"I'm fine\" sounds off, ask once more. \"Are you sure? You looked like you were having a hard time earlier.\"",
+      "cheer": "Before you say \"It'll be fine\", put one short sentence in front of it. \"That must have hurt.\"",
+      "fix": "Even if you already see a way out, ask first. \"Do you want ideas, or do you want me to just listen?\"",
+      "push": "Before giving your view, say theirs back in one sentence. \"So the deadline is what worries you most, right?\"",
+      "hide": "Take one thing you swallowed and say it in a small way. \"What happened earlier stung a little. Can we talk for a minute?\"",
+      "feel": "When you think you know how someone feels, check it. \"Do you feel bad about this? I might be wrong.\"",
+      "care": "After you name the feeling, add that you are around. \"I'm here if you want to talk.\"",
+      "both": "Once both sides have spoken, say what happens next. \"Then let's start with this one together.\"",
+      "max": "Think of one conversation you had today. Which answer in these scenes was closest to what you said?"
+    },
+    "notes": {
+      "s1": {
+        "a": "This treats the tears as part of the anger. The app felt it leaves out the hurt in \"You never listen to me.\"",
+        "b": "This connects the tears after the anger with \"You never listen to me.\" It sees someone who wants to be heard more than someone who wants a fight.",
+        "c": "This reads the tears as a tactic. Nothing in the scene points to that, and seeing it that way means her words go unheard.",
+        "d": "This notices there is more than anger. But if she doesn't know why, the reason she says out loud gets passed over."
+      },
+      "s2": {
+        "a": "This reads the blank face as rudeness. The app felt it misses that he still tried to say thank you.",
+        "b": "This sees the lost smile as being overwhelmed, not as rejection. The app thought guilt fits better once you consider that he only received.",
+        "c": "This hears the guilt of having nothing to give back in that trailing \"thanks.\" It also fits the moment: the smile goes right after the gift arrives.",
+        "d": "This says he is secretly pleased. He may be, but the app thought it doesn't quite explain the blank face and the trailing voice."
+      },
+      "s3": {
+        "a": "This links the phone to the change in his face. The app gave more points to his position: he is in a meeting and has to hold it in.",
+        "b": "This aims the frustration at his colleague. But his face changed after the phone, and all she did was look worried.",
+        "c": "This treats it as nothing much. The phone is indeed the trigger, but boredom doesn't match a face that worries the person next to him.",
+        "d": "This looks past the news to what he is holding back right now. It also takes in that he can't show it freely in front of people."
+      },
+      "s4": {
+        "a": "This reads the nervous smile together with what the grandmother says. It is closest to \"I can tell you're not really okay.\"",
+        "b": "This reads the nervous smile as annoyance with the visit. Yet what the grandmother voices is worry, not offence.",
+        "c": "This treats the grandmother's worry as imagination. But the scene tells us first that the daughter's smile was nervous.",
+        "d": "This sees that the daughter has something unsaid. The app gave more points to hidden pain than to nerves."
+      },
+      "s5": {
+        "a": "This jumps to the next exam to give your friend a lift. \"It's just one test\" can sound like there is nothing to be upset about.",
+        "b": "This goes straight to something useful. It may help later, but right now it can sound like \"you studied wrong.\"",
+        "c": "This names the frustration first and leaves it to your friend whether to talk. No advice and no pressure is what earned it 3 points.",
+        "d": "This recognises the effort and says disappointment is fine. It is very close to the 3-point answer, which got one more point for offering to be there."
+      },
+      "s6": {
+        "a": "This promises that things will get better. The care comes through, but \"don't cry\" can make the tears feel like a mistake.",
+        "b": "This tries to reassure by saying it happens to everyone. To someone who can't stop crying, it can sound like it is no big deal.",
+        "c": "This offers to go somewhere together. It is a kind idea, but it leaves out any word about the crying itself.",
+        "d": "Your colleague says sorry for crying, and this tells them there is nothing to be sorry for. It doesn't rush them, and it stays."
+      },
+      "s7": {
+        "a": "This shows faith that it will go well. It is warm, but \"don't overthink it\" leaves the fear of messing up where it was.",
+        "b": "Saying you were nervous too takes away some of the embarrassment, and then it moves on to something you do together. It holds both empathy and help.",
+        "c": "This looks at the schedule first. To someone who is shaking, it can sound like \"you are not ready.\"",
+        "d": "This tries to loosen the tension with a laugh. It works between friends, but a serious worry can feel brushed off as a joke."
+      },
+      "s8": {
+        "a": "This tries to put things right on the spot. Being angry makes sense, but in front of everyone the argument may be remembered more than the idea.",
+        "b": "This keeps the meeting from turning into a fight, which the app gave 2 points. But nobody learns the idea was yours, and you carry the resentment alone.",
+        "c": "This talks to the coworker in private and gives the boss a record. It protects both their dignity and your share.",
+        "d": "This claims the idea with a light touch. It is quick and clever, but the app marked it down for hinting instead of settling it with the coworker."
+      },
+      "s9": {
+        "a": "This focuses on ending the argument fast. It saves time, but the side that wasn't chosen may never learn why.",
+        "b": "This stops things with the leader's decision. In a hurry that can be necessary, but what the two were worried about never gets heard.",
+        "c": "This lets things cool down and then hears both in turn. The app gave one more point for also finding common ground and leading to a decision.",
+        "d": "This accepts both views and uses the project goals to find where they meet. It does the listening and the deciding together."
+      },
+      "s10": {
+        "a": "This doesn't hide your joy, and the app liked that. But if your friend is supposed to be happy, it gets hard for them to say they are hurting.",
+        "b": "This shrinks your joy for your friend's sake. It comes from care, but it can feel like pity, and it makes your own effort smaller too.",
+        "c": "This accepts the award warmly and checks on your friend later. The app ranked saying something about their effort on the spot higher, though some friends would be more grateful for the quiet way.",
+        "d": "This leaves out neither your joy, nor your friend's effort, nor a talk between the two of you. The app gave it 3 points for covering all three."
+      }
+    }
   }
 }

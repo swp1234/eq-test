@@ -128,22 +128,13 @@
     "optD": "Dankbar annehmen, öffentlich die Leistung des Freundes würdigen, dann privat echtes Mitgefühl zeigen"
   },
   "feedback": {
-    "perfect": "Ausgezeichnete emotionale Einsicht!",
+    "perfect": "Das ist hier die 3-Punkte-Antwort.",
     "good": "Gut gelesen!",
     "okay": "Nicht schlecht, weiter beobachten!",
     "miss": "Knifflige Frage!"
   },
-  "tips": {
-    "awareness": "Üben Sie 3-mal täglich einen Emotions-Check-in: Halten Sie inne und benennen Sie genau, was Sie fühlen und warum.",
-    "empathy": "Wenn Sie jemandem zuhören, konzentrieren Sie sich darauf, dessen Gefühle zu verstehen, bevor Sie antworten.",
-    "social": "Erkennen Sie bei Konflikten die Perspektive des anderen an, bevor Sie Ihre eigene teilen.",
-    "regulation": "Wenn starke Emotionen aufkommen, nehmen Sie 3 tiefe Atemzüge vor der Reaktion. Diese kleine Pause verändert alles.",
-    "general": "Wählen Sie eine Reaktion für diese Woche und beobachten Sie, was geschieht."
-  },
   "result": {
     "dimTitle": "Verteilung der Szenariopunkte",
-    "tipsTitle": "Reflexionsimpulse",
-    "personalTips": "Ideen zum Ausprobieren",
     "retry": "Erneut versuchen",
     "moreTests": "Verwandte Reflexionen",
     "boundary": "Dies sind Punkte aus 10 festen Szenarien, kein gemessener EQ-Wert und keine Diagnose.",
@@ -161,5 +152,152 @@
     "title": "So wird gezählt und so nutzt du es",
     "p1": "Jede der zehn Szenen bringt 0 bis 3 Punkte, höchstens also 30. Vier fragen, was jemand fühlen könnte, drei, wie du reagieren würdest, und drei stellen dich mitten in einen Konflikt.",
     "p2": "Wähle, was du wirklich tun würdest, nicht was am besten klingt. Schau danach auf die Szenen, bei denen du gezögert hast, und überlege, was die andere Person gebraucht hätte. Dieses Gespräch, allein oder mit einer Vertrauensperson, ist mehr wert als die Zahl."
+  },
+  "reading": {
+    "best": "Ihre Szene mit den meisten Punkten",
+    "worst": "Am weitesten von der 3-Punkte-Antwort entfernt",
+    "odd": "Hier sind Sie einen anderen Weg gegangen",
+    "try": "Etwas für heute",
+    "review": "Alle zehn Szenen im Rückblick",
+    "mine": "Ihre Antwort",
+    "top": "Die 3-Punkte-Antwort dieser App",
+    "why": "Die 3-Punkte-Antworten hat die Person festgelegt, die diese App gemacht hat. Je nach Beziehung und Situation kann eine andere Antwort besser passen.",
+    "dimNote": "Jede Szene zählt mit voller Punktzahl für einen Hauptbereich und mit der Hälfte (gerundet) für einen zweiten. Deshalb ergeben die vier Bereiche zusammen nicht Ihre Gesamtpunktzahl.",
+    "max": "Sie haben in allen zehn Szenen die 3-Punkte-Antwort gewählt. Sie haben die Szenen also so gesehen wie die Person hinter der App. Das heißt nicht, dass jedes echte Gespräch so läuft.",
+    "zero": "Sie haben in allen zehn Szenen die 0-Punkte-Antwort gewählt. Sie und diese App haben die Szenen gegensätzlich gelesen. Das heißt nicht, dass Sie andere nicht verstehen. Unten sehen Sie, wo sich die Lesarten trennen.",
+    "steady": "In jedem der drei Teile sind Sie durchgehend bei einer einzigen Art geblieben.",
+    "flat": "Alle zehn Szenen brachten gleich viele Punkte, deshalb lässt sich keine einzelne hervorheben.",
+    "read": "Andere lesen",
+    "reply": "Etwas sagen",
+    "conflict": "Mit Konflikten umgehen",
+    "names": {
+      "s1": "Die Frau, die schimpft und dann weint",
+      "s2": "Der Junge, dessen Lächeln verschwindet",
+      "s3": "Der Manager am Handy",
+      "s4": "Der Besuch der Großmutter",
+      "s5": "Die nicht bestandene Prüfung",
+      "s6": "Tränen nach der Trennung",
+      "s7": "Die erste große Präsentation",
+      "s8": "Die Idee, die Ihnen genommen wurde",
+      "s9": "Zwei streiten im Team",
+      "s10": "Der Freund ohne Preis"
+    },
+    "kinds": {
+      "feel": "Das Gefühl dahinter suchen",
+      "suspect": "Etwas Schlechtes vermuten",
+      "surface": "Nur das Sichtbare lesen",
+      "care": "Das Gefühl ansprechen",
+      "cheer": "Aufmuntern",
+      "fix": "Eine Lösung anbieten",
+      "both": "Beide Seiten beachten",
+      "push": "Die eigene Sicht voranstellen",
+      "hide": "Es für sich behalten"
+    },
+    "heads": {
+      "feel": {
+        "care": "Sie haben meist das Gefühl hinter dem Gesicht gesucht, und auch beim Reden haben Sie zuerst dieses Gefühl angesprochen.",
+        "cheer": "Sie haben meist das Gefühl hinter dem Gesicht gesucht. Beim Reden kam dann aber die Aufmunterung vor diesem Gefühl.",
+        "fix": "Sie haben meist das Gefühl hinter dem Gesicht gesucht. Beim Reden kam dann aber die Lösung vor dem Gefühl.",
+        "mixed": "Sie haben meist das Gefühl hinter dem Gesicht gesucht. Beim Reden haben Sie je einmal das Gefühl angesprochen, aufgemuntert und eine Lösung angeboten."
+      },
+      "suspect": {
+        "care": "Sie haben oft etwas Schlechtes vermutet. Als es ans Reden ging, haben Sie trotzdem zuerst das Gefühl der anderen Person angesprochen.",
+        "cheer": "Sie haben oft etwas Schlechtes vermutet, und wenn es jemandem schlecht ging, haben Sie zuerst etwas Aufmunterndes gesagt.",
+        "fix": "Sie haben oft etwas Schlechtes vermutet, und wenn es jemandem schlecht ging, haben Sie eher über Lösungen als über Gefühle gesprochen.",
+        "mixed": "Sie haben oft etwas Schlechtes vermutet. Wenn es jemandem schlecht ging, haben Sie je einmal das Gefühl angesprochen, aufgemuntert und eine Lösung angeboten."
+      },
+      "surface": {
+        "care": "Sie haben eher nur gelesen, was offen zu sehen war. Beim Reden haben Sie trotzdem zuerst das Gefühl angesprochen.",
+        "cheer": "Sie haben eher nur gelesen, was offen zu sehen war, und beim Reden lieber aufgemuntert als nachgefragt.",
+        "fix": "Sie haben eher nur gelesen, was offen zu sehen war, und sind beim Reden gleich zur Lösung übergegangen.",
+        "mixed": "Sie haben eher nur gelesen, was offen zu sehen war. Beim Reden haben Sie je einmal das Gefühl angesprochen, aufgemuntert und eine Lösung angeboten."
+      },
+      "mixed": {
+        "care": "Wie Sie andere lesen, war von Szene zu Szene verschieden. Beim Reden haben Sie trotzdem meist mit dem Gefühl angefangen.",
+        "cheer": "Wie Sie andere lesen, war von Szene zu Szene verschieden. Beim Reden haben Sie eher aufgemuntert.",
+        "fix": "Wie Sie andere lesen, war von Szene zu Szene verschieden. Beim Reden haben Sie eher eine Lösung angeboten.",
+        "mixed": "Weder beim Lesen noch beim Reden gab es eine klare Richtung. Sie haben von Szene zu Szene anders gewählt."
+      }
+    },
+    "clash": {
+      "both": "Im Konflikt haben Sie häufiger auf Ihre eigene Position und auf die andere Person zugleich geachtet.",
+      "push": "Im Konflikt haben Sie häufiger Ihre eigene Sicht vorangestellt.",
+      "hide": "Im Konflikt haben Sie häufiger für sich behalten, was Sie sagen wollten.",
+      "mixed": "In den drei Konflikten haben Sie je einmal beide Seiten beachtet, Ihre Sicht vorangestellt und sich zurückgehalten."
+    },
+    "tries": {
+      "suspect": "Wenn sich ein Gesicht verändert, fragen Sie, bevor Sie den Grund erraten: „Ist was passiert? Du wirkst gerade anders.“",
+      "surface": "Wenn ein „Alles gut“ nicht ganz echt klingt, fragen Sie noch einmal nach: „Wirklich? Vorhin sahst du mitgenommen aus.“",
+      "cheer": "Bevor Sie „Das wird schon“ sagen, setzen Sie einen kurzen Satz davor: „Das hat bestimmt wehgetan.“",
+      "fix": "Auch wenn Sie schon eine Lösung sehen, fragen Sie zuerst: „Möchtest du Ideen, oder soll ich einfach zuhören?“",
+      "push": "Bevor Sie Ihre Meinung sagen, geben Sie die andere in einem Satz wieder: „Dir macht also vor allem der Termin Sorgen, oder?“",
+      "hide": "Nehmen Sie einen Satz, den Sie heruntergeschluckt haben, und sagen Sie ihn ganz klein: „Das vorhin hat mich ein bisschen getroffen. Können wir kurz reden?“",
+      "feel": "Wenn Sie ein Gefühl vermuten, fragen Sie nach, ob es stimmt: „Ist dir das unangenehm? Vielleicht liege ich auch falsch.“",
+      "care": "Wenn Sie das Gefühl angesprochen haben, sagen Sie noch, dass Sie da sind: „Wenn du reden willst, bin ich da.“",
+      "both": "Wenn beide Seiten gesprochen haben, sagen Sie auch, wie es weitergeht: „Dann fangen wir zusammen damit an.“",
+      "max": "Denken Sie an ein Gespräch von heute. Welcher Antwort aus diesen Szenen kam das am nächsten, was Sie gesagt haben?"
+    },
+    "notes": {
+      "s1": {
+        "a": "Hier gelten auch die Tränen als Teil der Wut. Der App fehlt dabei die Verletzung in „Du hörst mir nie zu“.",
+        "b": "Hier werden die Tränen nach der Wut mit „Du hörst mir nie zu“ verbunden. Die Antwort sieht jemanden, der gehört werden will, nicht jemanden, der Streit sucht.",
+        "c": "Hier gelten die Tränen als Taktik. Dafür gibt es in der Szene keinen Hinweis, und ihre Worte werden so überhört.",
+        "d": "Hier fällt auf, dass da mehr ist als Wut. Wer aber meint, sie kenne den Grund nicht, übergeht den Grund, den sie selbst nennt."
+      },
+      "s2": {
+        "a": "Hier gilt das leere Gesicht als Unhöflichkeit. Der App fehlt dabei, dass er sich trotzdem bedanken wollte.",
+        "b": "Hier ist das verschwundene Lächeln Überwältigung, keine Ablehnung. Weil er nur etwas bekommen hat, passen für die App Schuldgefühle noch besser.",
+        "c": "Hier klingt im zögernden „danke“ mit, dass er selbst nichts zu geben hat. Dazu passt, dass das Lächeln gleich nach dem Geschenk verschwindet.",
+        "d": "Hier freut er sich heimlich. Das kann sein, erklärt für die App aber das leere Gesicht und die stockende Stimme nicht ganz."
+      },
+      "s3": {
+        "a": "Hier werden das Handy und der veränderte Ausdruck verbunden. Mehr Punkte gab die App dafür, dass er im Meeting seine Gefühle zurückhalten muss.",
+        "b": "Hier richtet sich der Ärger gegen die Kollegin. Sein Gesicht hat sich aber erst nach dem Blick aufs Handy verändert, und sie hat nur besorgt geschaut.",
+        "c": "Hier ist nichts Besonderes passiert. Das Handy ist tatsächlich der Auslöser, aber Langeweile passt kaum zu einem Gesicht, das andere besorgt macht.",
+        "d": "Hier geht es weniger um die Nachricht als um das, was er gerade aushält. Mitgelesen ist auch, dass er es vor anderen nicht offen zeigen kann."
+      },
+      "s4": {
+        "a": "Hier werden das nervöse Lächeln und die Worte der Großmutter zusammen gelesen. Das ist am nächsten an „Ich sehe, dass es dir nicht gut geht“.",
+        "b": "Hier ist das nervöse Lächeln Ärger über den Besuch. Die Großmutter spricht aber Sorge aus, keine Kränkung.",
+        "c": "Hier gilt die Sorge der Großmutter als Einbildung. Die Szene sagt uns aber vorher, dass die Tochter nervös gelächelt hat.",
+        "d": "Hier wird bemerkt, dass die Tochter etwas noch nicht gesagt hat. Verborgenem Schmerz gab die App mehr Punkte als Nervosität."
+      },
+      "s5": {
+        "a": "Das soll Mut machen und springt gleich zur nächsten Prüfung. „Es ist nur eine Prüfung“ kann klingen, als gäbe es keinen Grund, traurig zu sein.",
+        "b": "Das bringt sofort etwas Nützliches. Später kann es helfen, im Moment klingt es leicht wie „Du hast falsch gelernt“.",
+        "c": "Das spricht zuerst den Frust an und überlässt es der anderen Person, ob sie reden will. Kein Rat und kein Druck, dafür gab es 3 Punkte.",
+        "d": "Das erkennt die Mühe an und lässt die Enttäuschung zu. Es liegt sehr nah an der 3-Punkte-Antwort, die einen Punkt mehr bekam, weil sie anbietet, da zu sein."
+      },
+      "s6": {
+        "a": "Das verspricht, dass es besser wird. Die Zuneigung kommt an, aber „wein nicht“ kann so wirken, als wären die Tränen falsch.",
+        "b": "Das will beruhigen, weil es allen so geht. Wer gerade nicht aufhören kann zu weinen, hört darin vielleicht: Ist doch nicht schlimm.",
+        "c": "Das schlägt vor, gemeinsam rauszugehen. Eine freundliche Idee, nur kommt das Weinen selbst darin nicht vor.",
+        "d": "Jemand entschuldigt sich fürs Weinen, und diese Antwort sagt: Dafür musst du dich nicht entschuldigen. Sie drängt nicht und bleibt da."
+      },
+      "s7": {
+        "a": "Das zeigt Vertrauen. Es ist warm, aber mit „denk nicht zu viel nach“ bleibt die Angst, alles zu vermasseln, einfach stehen.",
+        "b": "Die eigene Nervosität zuzugeben, nimmt etwas von der Scham, und dann folgt etwas Gemeinsames. Mitgefühl und Hilfe sind beide dabei.",
+        "c": "Das schaut zuerst auf den Termin. Wer gerade zittert, hört darin vielleicht: „Du bist nicht so weit.“",
+        "d": "Das will die Anspannung weglachen. Unter Vertrauten klappt das, eine ernste Sorge kann sich so aber auch abgetan anfühlen."
+      },
+      "s8": {
+        "a": "Das will die Sache sofort klarstellen. Wut ist hier verständlich, aber vor allen bleibt vielleicht eher der Streit in Erinnerung als die Idee.",
+        "b": "Das macht aus dem Meeting keinen Streit, dafür gab die App 2 Punkte. Aber niemand erfährt, dass es Ihre Idee war, und den Groll tragen Sie allein.",
+        "c": "Das klärt die Sache unter vier Augen und gibt dem Chef einen Beleg. So bleiben das Gesicht des Kollegen und Ihr Anteil gewahrt.",
+        "d": "Das reklamiert die Idee mit leichter Hand. Schnell und geschickt, aber die App bewertete niedriger, dass es bei einer Andeutung bleibt, statt mit dem Kollegen zu sprechen."
+      },
+      "s9": {
+        "a": "Das will den Streit schnell beenden. Es spart Zeit, aber die andere Seite erfährt vielleicht nie, warum sie nicht gewählt wurde.",
+        "b": "Das beendet die Lage per Entscheidung von oben. Wenn es eilt, kann das nötig sein, aber was die beiden besorgt, bleibt ungehört.",
+        "c": "Das lässt alle abkühlen und dann beide nacheinander reden. Einen Punkt mehr gab die App dafür, danach auch Gemeinsames zu finden und zu entscheiden.",
+        "d": "Das erkennt beide Sichtweisen an und sucht anhand der Projektziele, wo sie zusammenpassen. Zuhören und Entscheiden kommen hier zusammen."
+      },
+      "s10": {
+        "a": "Das versteckt Ihre Freude nicht, und das gefiel der App. Wenn der Freund sich aber freuen soll, kann er schwer sagen, dass er enttäuscht ist.",
+        "b": "Das macht Ihre Freude dem Freund zuliebe kleiner. Es kommt aus Rücksicht, kann aber wie Mitleid wirken und macht auch Ihre Mühe klein.",
+        "c": "Das nimmt den Preis dankbar an und sieht später nach dem Freund. Die App setzte es höher, seine Leistung gleich vor allen zu erwähnen. Manche Freunde schätzen die leise Art aber mehr.",
+        "d": "Das lässt weder Ihre Freude noch die Leistung des Freundes noch das Gespräch zu zweit aus. Weil alle drei dabei sind, gab die App 3 Punkte."
+      }
+    }
   }
 }

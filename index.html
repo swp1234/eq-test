@@ -723,16 +723,15 @@
       margin-bottom: 20px;
     }
     .score-svg { width: 180px; height: 180px; transform: rotate(-90deg); }
-    .score-bg { fill: none; stroke: var(--border); stroke-width: 12; }
+    .score-bg { fill: none; stroke: currentColor; stroke-opacity: 0.25; stroke-width: 12; }
     .score-arc {
       fill: none;
-      stroke: var(--primary);
+      stroke: currentColor;
       stroke-width: 12;
       stroke-linecap: round;
       stroke-dasharray: 502;
       stroke-dashoffset: 502;
       transition: stroke-dashoffset 1.5s cubic-bezier(0.4, 0, 0.2, 1);
-      filter: drop-shadow(0 0 8px rgba(0,188,212,0.6));
     }
     .score-center {
       position: absolute;
@@ -842,46 +841,31 @@
       width: 0;
     }
 
-    /* Tips card */
-    .tips-card {
+    /* Reading made from the answers */
+    .reading-head { font-size: 1.2rem; line-height: 1.55; font-weight: 700; color: var(--text); margin: 0 0 10px; }
+    .reading-core { margin: 24px 0 20px; }
+    .reading-core > p { color: var(--text); line-height: 1.65; margin: 0 0 8px; }
+    .reading-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 20px;
-      margin-bottom: 24px;
-      backdrop-filter: blur(12px);
+      padding: 18px;
+      margin: 0 0 14px;
+      overflow-wrap: anywhere;
     }
-    .tips-card-header {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 12px;
-      font-weight: 700;
-      font-size: 0.95rem;
-    }
-    .tips-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .tips-list li {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      line-height: 1.5;
-      padding-left: 20px;
-      position: relative;
-    }
-    .tips-list li::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 8px;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--primary);
-    }
+    .reading-card h3, .reading-item h3 { font-size: 1rem; line-height: 1.45; color: var(--text); margin: 0 0 6px; }
+    .reading-label { display: block; font-size: 0.82rem; font-weight: 700; color: var(--text-muted); margin: 0 0 4px; }
+    .reading-context { font-size: 0.88rem; line-height: 1.6; margin: 0 0 12px; }
+    .reading-answer { border-left: 3px solid var(--t-accent); padding: 2px 0 2px 12px; margin: 0 0 10px; }
+    .reading-answer p, .reading-note { color: var(--text); font-size: 0.95rem; line-height: 1.6; margin: 0; }
+    .reading-note { margin: 0 0 14px; }
+    .reading-note:last-child { margin-bottom: 0; }
+    .reading-why { font-size: 0.88rem; line-height: 1.6; margin: 0 0 14px; }
+    .reading-part { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); margin: 0 0 12px; overflow-wrap: anywhere; }
+    .reading-part summary { min-height: 48px; padding: 14px 18px; cursor: pointer; color: var(--text); font-weight: 700; line-height: 1.5; }
+    .reading-part summary span { font-weight: 400; font-size: 0.88rem; color: var(--text-muted); display: block; }
+    .reading-item { padding: 16px 18px; border-top: 1px solid var(--border); }
+    .reading-item [data-answer-reading] + .reading-answer { margin-top: 14px; }
 
     /* Related Tests */
     .related-tests { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border); }
@@ -889,6 +873,7 @@
     .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .related-card { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 8px; background: var(--bg-2); border: 1px solid var(--border); border-radius: 12px; text-decoration: none; color: var(--text); transition: transform 0.2s, border-color 0.2s; }
     .related-card:hover { transform: translateY(-2px); border-color: var(--card-color, var(--primary)); }
+    #btn-retry { margin-top: 20px; }
     .related-emoji { font-size: 28px; }
     .related-name { font-size: 12px; font-weight: 600; text-align: center; color: var(--text-dim); }
     /* ===== Responsive ===== */
@@ -1072,22 +1057,23 @@
         <p class="result-boundary" data-i18n="result.boundary">These are points from 10 fixed scenarios, not a measured EQ level or diagnosis.</p>
       </div>
 
+      <div class="reading-core" id="reading-core" data-answer-reading></div>
+
       <div class="result-primary-action" id="result-primary-action">
         <p data-i18n="result.nextPrompt">Turn the reflection into one practical next step by checking your current stress load.</p>
         <a href="/stress-check/" class="btn btn-primary" id="btn-next" data-target-slug="stress-check" data-i18n="related.stressCheck">Stress Check</a>
       </div>
 
+      <div id="reading-more" data-answer-reading></div>
+
+      <h2 class="section-title" data-i18n="reading.review">Look back at all ten scenes</h2>
+      <p class="reading-why" data-i18n="reading.why">The person who made this app chose the 3-point answers. Depending on who you are talking to and what is going on, another answer may fit better.</p>
+      <div id="reading-review"></div>
+
       <p class="section-title" data-i18n="result.dimTitle">Scenario point distribution</p>
       <div class="dim-bars" id="dim-bars"></div>
 
-      <p class="section-title" data-i18n="result.tipsTitle">Reflection prompts</p>
-      <div class="tips-card" id="tips-card">
-        <div class="tips-card-header">
-          <span>&#128161;</span>
-          <span data-i18n="result.personalTips">Ideas to try</span>
-        </div>
-        <ul class="tips-list" id="tips-list"></ul>
-      </div>
+      <p class="reading-why" data-i18n="reading.dimNote">Each scene adds its full points to a main area and half, rounded, to a second one. That is why the four areas do not add up to your total.</p>
 
       <div class="related-tests">
         <h3 data-i18n="result.moreTests">Related reflections</h3>
@@ -1113,7 +1099,7 @@
     <div class="feedback-msg" id="feedback-msg"></div>
   </div>
 
-  <script src="js/i18n.js"></script>
+  <script src="js/i18n.js?v=7"></script>
   <script>
   (() => {
     'use strict';
@@ -1124,70 +1110,81 @@
     // emojis: array of emoji actors for the theater
     // mood: 'tense' | 'warm' | 'cool' | 'neutral'
     // scores: [points for option A, B, C, D] (0-3 each)
-    // dimMap: which dimensions get the points [dim for A-best, etc.]
+    // kinds: how each option goes about it, read from its wording (not from its score)
+    //   decoder: feel | suspect | surface, response: care | cheer | fix, dilemma: both | push | hide
     const SCENES = [
       // === EMOTION DECODER (4 rounds) ===
       {
         id: 1, type: 'decoder', dims: ['awareness', 'empathy'],
         emojis: ['👩😡', '→', '👨😰', '→', '👩😢'],
         mood: 'tense',
-        scores: [1, 3, 0, 2] // B is best
+        scores: [1, 3, 0, 2], // B is best
+        kinds: ['surface', 'feel', 'suspect', 'surface']
       },
       {
         id: 2, type: 'decoder', dims: ['awareness', 'empathy'],
         emojis: ['👦😊', '→', '👧🎁', '→', '👦😶'],
         mood: 'warm',
-        scores: [0, 2, 3, 1] // C is best
+        scores: [0, 2, 3, 1], // C is best
+        kinds: ['suspect', 'feel', 'feel', 'feel']
       },
       {
         id: 3, type: 'decoder', dims: ['awareness'],
         emojis: ['👨‍💼😊', '📱', '👨‍💼😤', '→', '👩‍💼😟'],
         mood: 'tense',
-        scores: [2, 0, 1, 3] // D is best
+        scores: [2, 0, 1, 3], // D is best
+        kinds: ['feel', 'suspect', 'surface', 'feel']
       },
       {
         id: 4, type: 'decoder', dims: ['empathy', 'awareness'],
         emojis: ['👵😊', '→', '👩😅', '→', '👵😔'],
         mood: 'warm',
-        scores: [3, 1, 0, 2] // A is best
+        scores: [3, 1, 0, 2], // A is best
+        kinds: ['feel', 'suspect', 'surface', 'feel']
       },
       // === BEST RESPONSE (3 rounds) ===
       {
         id: 5, type: 'response', dims: ['empathy', 'social'],
         emojis: ['👫', '😔', '📝❌'],
         mood: 'cool',
-        scores: [0, 1, 3, 2] // C is best
+        scores: [0, 1, 3, 2], // C is best
+        kinds: ['cheer', 'fix', 'care', 'care']
       },
       {
         id: 6, type: 'response', dims: ['empathy', 'regulation'],
         emojis: ['👩', '😭', '💔'],
         mood: 'tense',
-        scores: [1, 0, 2, 3] // D is best
+        scores: [1, 0, 2, 3], // D is best
+        kinds: ['cheer', 'cheer', 'fix', 'care']
       },
       {
         id: 7, type: 'response', dims: ['social', 'empathy'],
         emojis: ['👨‍💼', '😰', '🏢', '📊'],
         mood: 'cool',
-        scores: [2, 3, 0, 1] // B is best
+        scores: [2, 3, 0, 1], // B is best
+        kinds: ['cheer', 'care', 'fix', 'cheer']
       },
       // === SOCIAL DILEMMA (3 rounds) ===
       {
         id: 8, type: 'dilemma', dims: ['regulation', 'social'],
         emojis: ['👤😤', '→', '👨‍💼😊', '→', '🏢'],
         mood: 'tense',
-        scores: [0, 2, 3, 1] // C is best
+        scores: [0, 2, 3, 1], // C is best
+        kinds: ['push', 'hide', 'both', 'push']
       },
       {
         id: 9, type: 'dilemma', dims: ['social', 'regulation'],
         emojis: ['👥😠', '⚡', '👤😐'],
         mood: 'tense',
-        scores: [1, 0, 2, 3] // D is best
+        scores: [1, 0, 2, 3], // D is best
+        kinds: ['push', 'push', 'both', 'both']
       },
       {
         id: 10, type: 'dilemma', dims: ['regulation', 'awareness'],
         emojis: ['👤🏆', '→', '👥😒', '→', '👤😕'],
         mood: 'cool',
-        scores: [2, 0, 1, 3] // D is best
+        scores: [2, 0, 1, 3], // D is best
+        kinds: ['push', 'hide', 'both', 'both']
       }
     ];
 
@@ -1207,7 +1204,7 @@
     // ===== State =====
     let currentRound = 0;
     let roundScores = []; // points earned per round
-    let dimScores = { awareness: 0, empathy: 0, social: 0, regulation: 0 };
+    let picks = []; // option index per round, kept in memory only
     let isDark = true;
     let answered = false;
     let autoStartConsumed = false;
@@ -1391,12 +1388,7 @@
       const points = scene.scores[optIdx];
       roundScores[roundIdx] = points;
 
-      // Add to dimension scores
-      scene.dims.forEach((dim, di) => {
-        // Primary dimension gets full points, secondary gets half (rounded)
-        const dimPts = di === 0 ? points : Math.round(points / 2);
-        dimScores[dim] = (dimScores[dim] || 0) + dimPts;
-      });
+      picks[roundIdx] = optIdx;
 
       // Visual feedback on options
       const cards = document.querySelectorAll('.option-card');
@@ -1452,6 +1444,15 @@
       return roundScores.reduce((a, b) => a + b, 0);
     }
 
+    // The main area gets the full points, the second one gets half (rounded)
+    function getDimScore(dimKey) {
+      return SCENES.reduce((sum, scene, i) => {
+        const at = scene.dims.indexOf(dimKey);
+        if (at < 0) return sum;
+        return sum + (at === 0 ? roundScores[i] : Math.round(roundScores[i] / 2));
+      }, 0);
+    }
+
     // Max possible per dimension depends on how many scenes target it
     function getDimMax(dimKey) {
       let max = 0;
@@ -1502,6 +1503,155 @@
       observer.observe(target);
     }
 
+    // ===== Reading made from the answers =====
+    const LETTERS = ['a', 'b', 'c', 'd'];
+    const PARTS = [
+      { key: 'read', type: 'decoder' },
+      { key: 'reply', type: 'response' },
+      { key: 'conflict', type: 'dilemma' }
+    ];
+    const TRY_ORDER = ['fix', 'cheer', 'hide', 'push', 'suspect', 'surface', 'both', 'care', 'feel'];
+    const kindOf = i => SCENES[i].kinds[picks[i]];
+
+    function readPart(part) {
+      const rounds = SCENES.map((s, i) => i).filter(i => SCENES[i].type === part.type);
+      const counts = {};
+      rounds.forEach(i => { counts[kindOf(i)] = (counts[kindOf(i)] || 0) + 1; });
+      const order = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || TRY_ORDER.indexOf(a) - TRY_ORDER.indexOf(b));
+      const share = counts[order[0]] / rounds.length;
+      const points = rounds.reduce((sum, i) => sum + roundScores[i], 0);
+      // A way of answering leads only when it is more than half of the part.
+      return { key: part.key, rounds, counts, order, share, points, max: rounds.length * 3, lead: share > 0.5 ? order[0] : 'mixed' };
+    }
+
+    function readAnswers() {
+      const parts = PARTS.map(readPart);
+      const all = SCENES.map((s, i) => i);
+      const rate = i => { const p = parts.find(x => x.rounds.includes(i)); return p.points / p.max; };
+      const high = Math.max(...roundScores);
+      const low = Math.min(...roundScores);
+      // Equal scores: the best comes from the strongest part, the furthest from the weakest one.
+      const best = high > 0 && high > low ? all.filter(i => roundScores[i] === high).sort((a, b) => rate(b) - rate(a) || a - b)[0] : -1;
+      const worst = low < 3 && high > low ? all.filter(i => roundScores[i] === low).sort((a, b) => rate(a) - rate(b) || a - b)[0] : -1;
+      const odd = parts.filter(p => p.lead !== 'mixed').sort((a, b) => b.share - a.share)
+        .flatMap(p => p.rounds.filter(i => kindOf(i) !== p.lead))
+        .find(i => i !== best && i !== worst);
+      const lost = {};
+      all.forEach(i => { lost[kindOf(i)] = (lost[kindOf(i)] || 0) + 3 - roundScores[i]; });
+      const top = TRY_ORDER.filter(k => lost[k] > 0).sort((a, b) => lost[b] - lost[a])[0];
+      return {
+        parts, best, worst,
+        odd: odd === undefined ? -1 : odd,
+        special: low === 3 ? 'max' : high === 0 ? 'zero' : '',
+        flat: high === low && high > 0 && high < 3,
+        steady: low < 3 && parts.every(p => p.share === 1),
+        tryKey: top || 'max'
+      };
+    }
+
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text) node.textContent = text;
+      return node;
+    }
+    const say = key => i18n.t('reading.' + key);
+    const optionText = (i, oi) => i18n.t('scene' + SCENES[i].id + '.opt' + LETTERS[oi].toUpperCase());
+    const noteText = (i, oi) => say('notes.s' + SCENES[i].id + '.' + LETTERS[oi]);
+
+    function answerBlock(label, i, oi) {
+      const wrap = document.createDocumentFragment();
+      const quote = el('div', 'reading-answer');
+      quote.append(el('span', 'reading-label', label), el('p', '', optionText(i, oi)));
+      wrap.append(quote, el('p', 'reading-note', noteText(i, oi)));
+      return wrap;
+    }
+    const topOf = i => SCENES[i].scores.indexOf(3);
+    const mineLabel = i => say('mine') + ' · ' + roundScores[i] + ' / 3 · ' + say('kinds.' + kindOf(i));
+
+    function sceneCard(title, i, withTop) {
+      const card = el('article', 'reading-card');
+      card.append(
+        el('span', 'reading-label', title),
+        el('h3', '', say('names.s' + SCENES[i].id)),
+        el('p', 'reading-context', i18n.t('scene' + SCENES[i].id + '.context')),
+        answerBlock(mineLabel(i), i, picks[i])
+      );
+      if (withTop && picks[i] !== topOf(i)) card.append(answerBlock(say('top'), i, topOf(i)));
+      return card;
+    }
+
+    function clearReading() {
+      ['reading-core', 'reading-more', 'reading-review'].forEach(id => $(id).replaceChildren());
+    }
+
+    function renderReading() {
+      const open = [...document.querySelectorAll('.reading-part')].map(d => d.open);
+      clearReading();
+      const r = readAnswers();
+      const lead = key => r.parts.find(p => p.key === key).lead;
+
+      const core = $('reading-core');
+      core.append(el('h2', 'reading-head', say(r.special || 'heads.' + lead('read') + '.' + lead('reply'))));
+      if (!r.special) core.append(el('p', '', say('clash.' + lead('conflict'))));
+      if (r.steady && !r.special) core.append(el('p', '', say('steady')));
+      if (r.flat) core.append(el('p', '', say('flat')));
+      if (r.best >= 0) core.append(sceneCard(say('best'), r.best, false));
+      if (r.worst >= 0) core.append(sceneCard(say('worst'), r.worst, true));
+
+      const more = $('reading-more');
+      const tip = el('div', 'reading-card');
+      tip.append(el('h3', '', say('try')), el('p', 'reading-note', say('tries.' + r.tryKey)));
+      more.append(tip);
+      if (r.odd >= 0) more.append(sceneCard(say('odd'), r.odd, false));
+
+      r.parts.forEach((part, pi) => {
+        const box = el('details', 'reading-part');
+        box.open = Boolean(open[pi]);
+        const summary = el('summary', '', say(part.key));
+        const counts = el('span', '', part.points + ' / ' + part.max + ' · ' + part.order.map(k => say('kinds.' + k) + '\u00a0' + part.counts[k]).join(', '));
+        counts.setAttribute('data-answer-reading', '');
+        summary.append(counts);
+        box.append(summary);
+        part.rounds.forEach(i => {
+          const item = el('div', 'reading-item');
+          const mine = el('div');
+          mine.setAttribute('data-answer-reading', '');
+          mine.append(answerBlock(mineLabel(i), i, picks[i]));
+          item.append(
+            el('h3', '', say('names.s' + SCENES[i].id)),
+            el('p', 'reading-context', i18n.t('scene' + SCENES[i].id + '.context')),
+            mine
+          );
+          // The 3-point answer is the same for everyone, so it stays outside the reading block.
+          if (picks[i] !== topOf(i)) item.append(answerBlock(say('top'), i, topOf(i)));
+          box.append(item);
+        });
+        $('reading-review').append(box);
+      });
+
+      const bars = $('dim-bars');
+      bars.replaceChildren();
+      DIMS.forEach(dim => {
+        const score = getDimScore(dim.key);
+        const max = getDimMax(dim.key);
+        const bar = el('div', 'dim-bar-item');
+        const head = el('div', 'dim-bar-header');
+        const label = el('div', 'dim-bar-label');
+        const dot = el('div', 'dim-bar-dot');
+        dot.style.background = dim.color;
+        label.append(dot, el('span', '', dim.icon + ' ' + i18n.t('dim.' + dim.key)));
+        head.append(label, el('span', 'dim-bar-score', score + ' / ' + max));
+        const track = el('div', 'dim-bar-track');
+        const fill = el('div', 'dim-bar-fill');
+        fill.style.background = dim.color;
+        track.append(fill);
+        bar.append(head, track);
+        bars.append(bar);
+        requestAnimationFrame(() => { fill.style.width = (score / max) * 100 + '%'; });
+      });
+    }
+
     function showResult() {
       const total = calcTotal();
       quizRunning = false;
@@ -1525,48 +1675,7 @@
       requestAnimationFrame(animateScore);
       $('score-max').textContent = '/ 30';
 
-      const barsContainer = $('dim-bars');
-      barsContainer.innerHTML = '';
-      DIMS.forEach(dim => {
-        const score = dimScores[dim.key] || 0;
-        const max = getDimMax(dim.key);
-        const pct = max > 0 ? Math.round((score / max) * 100) : 0;
-        const bar = document.createElement('div');
-        bar.className = 'dim-bar-item';
-        bar.innerHTML = `
-          <div class="dim-bar-header">
-            <div class="dim-bar-label">
-              <div class="dim-bar-dot" style="background:${dim.color}"></div>
-              <span>${dim.icon} ${i18n.t('dim.' + dim.key)}</span>
-            </div>
-            <span class="dim-bar-score" style="color:${dim.color}">${pct}%</span>
-          </div>
-          <div class="dim-bar-track">
-            <div class="dim-bar-fill" style="background:${dim.color}" data-width="${pct}"></div>
-          </div>
-        `;
-        barsContainer.appendChild(bar);
-      });
-      requestAnimationFrame(() => {
-        document.querySelectorAll('.dim-bar-fill').forEach(el => {
-          el.style.width = el.dataset.width + '%';
-        });
-      });
-
-      const dimEntries = DIMS.map(dim => ({
-        key: dim.key,
-        pct: getDimMax(dim.key) > 0 ? (dimScores[dim.key] || 0) / getDimMax(dim.key) : 0
-      })).sort((a, b) => a.pct - b.pct);
-      const tipsList = $('tips-list');
-      tipsList.innerHTML = '';
-      dimEntries.slice(0, 2).forEach(entry => {
-        const item = document.createElement('li');
-        item.textContent = i18n.t('tips.' + entry.key);
-        tipsList.appendChild(item);
-      });
-      const generalItem = document.createElement('li');
-      generalItem.textContent = i18n.t('tips.general');
-      tipsList.appendChild(generalItem);
+      renderReading();
 
       if (!resultTracked) {
         resultTracked = true;
@@ -1619,7 +1728,8 @@
       relatedClickTargets.clear();
       currentRound = 0;
       roundScores = new Array(SCENES.length).fill(0);
-      dimScores = { awareness: 0, empathy: 0, social: 0, regulation: 0 };
+      picks = [];
+      clearReading();
       showScreen('scene');
       renderScene(0);
       const startParams = getEqStartParams(startSurface);
@@ -1631,7 +1741,8 @@
     $('btn-retry').addEventListener('click', () => {
       currentRound = 0;
       roundScores = new Array(SCENES.length).fill(0);
-      dimScores = { awareness: 0, empathy: 0, social: 0, regulation: 0 };
+      picks = [];
+      clearReading();
       quizRunning = false;
       showScreen('start');
       trackEqEvent('eq_test_retry');
@@ -1649,8 +1760,9 @@
         e.stopPropagation();
         await i18n.setLanguage(btn.dataset.lang);
         langMenu.classList.add('hidden');
-        if (screens.scene.classList.contains('active')) renderScene(currentRound);
-        if (screens.result.classList.contains('active')) showResult();
+        // While the answer feedback is up, the next scene follows by itself in the new language.
+        if (screens.scene.classList.contains('active') && !answered) renderScene(currentRound);
+        if (screens.result.classList.contains('active')) renderReading();
       });
     });
     document.addEventListener('click', () => langMenu.classList.add('hidden'));

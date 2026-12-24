@@ -128,22 +128,13 @@
     "optD": "Minnetle kabul etmek, arkadaşınızın çabasını alenen takdir etmek ve özel olarak içten empati göstermek"
   },
   "feedback": {
-    "perfect": "Mükemmel duygusal içgörü!",
+    "perfect": "Burada 3 puanlık yanıt bu.",
     "good": "İyi okuma!",
     "okay": "Fena değil, gözlemlemeye devam!",
     "miss": "Zor bir soruydu!"
   },
-  "tips": {
-    "awareness": "Günde 3 kez duygu kontrolü yapın: durun ve tam olarak ne hissettiğinizi ve nedenini adlandırın.",
-    "empathy": "Birini dinlerken, yanıtınızı oluşturmadan önce duygularını anlamaya odaklanın.",
-    "social": "Çatışmalarda kendi görüşünüzü paylaşmadan önce karşı tarafın bakış açısını kabul edin.",
-    "regulation": "Güçlü duygular yükseldiğinde yanıt vermeden önce 3 derin nefes alın. Bu küçük duraklama her şeyi değiştirir.",
-    "general": "Bu hafta denemek için bir yanıt seçin ve ne olduğunu gözlemleyin."
-  },
   "result": {
     "dimTitle": "Senaryo puanı dağılımı",
-    "tipsTitle": "Düşünme ipuçları",
-    "personalTips": "Denenecek fikirler",
     "retry": "Tekrar Dene",
     "moreTests": "İlgili çalışmalar",
     "boundary": "Bunlar 10 sabit senaryonun puanlarıdır; ölçülmüş EQ düzeyi veya tanı değildir.",
@@ -161,5 +152,152 @@
     "title": "Puanlama nasıl işler, nasıl kullanılır",
     "p1": "On sahnenin her biri 0 ile 3 puan verir, en fazla 30 olur. Dört sahne birinin ne hissettiğini, üçü nasıl karşılık vereceğinizi sorar, üçü de sizi bir çatışmanın ortasına koyar.",
     "p2": "Kulağa en iyi geleni değil, gerçekten yapacağınızı seçin. Sonra duraksadığınız sahnelere dönüp karşınızdakinin neye ihtiyaç duyduğunu düşünün. Kendinizle ya da güvendiğiniz biriyle bu konuşma, sayıdan daha değerlidir."
+  },
+  "reading": {
+    "best": "En çok puan aldığınız sahne",
+    "worst": "3 puanlık yanıta en uzak sahne",
+    "odd": "Farklı bir yol seçtiğiniz sahne",
+    "try": "Bugün deneyebileceğiniz bir şey",
+    "review": "On sahneye yeniden bakın",
+    "mine": "Sizin yanıtınız",
+    "top": "Bu uygulamanın 3 puanlık yanıtı",
+    "why": "3 puanlık yanıtları bu uygulamayı yapan kişi seçti. Karşınızdakiyle ilişkinize ve duruma göre başka bir yanıt daha uygun olabilir.",
+    "dimNote": "Her sahnenin puanı bir ana alana tam, ikinci bir alana ise yarısı yuvarlanarak eklenir. Bu yüzden dört alanın toplamı toplam puanınıza eşit değildir.",
+    "max": "On sahnenin hepsinde 3 puanlık yanıtı seçtiniz. Bu, sahnelere onları yazan kişi gibi baktığınız anlamına gelir; gerçek konuşmalarınızın hep böyle geçtiği anlamına gelmez.",
+    "zero": "On sahnenin hepsinde 0 puanlık yanıtı seçtiniz. Siz ve bu uygulama sahneleri tam ters okudunuz; bu, insanları anlamadığınız anlamına gelmez. Aşağıda iki bakışın nerede ayrıldığını görebilirsiniz.",
+    "steady": "Üç bölümün her birinde baştan sona tek bir yol izlediniz.",
+    "flat": "On sahnenin hepsi aynı puanı aldı, bu yüzden öne çıkan bir sahne yok.",
+    "read": "İnsanları okurken",
+    "reply": "Bir şey söylerken",
+    "conflict": "Anlaşmazlıkta",
+    "names": {
+      "s1": "Kızıp sonra ağlayan kadın",
+      "s2": "Gülümsemesi kaybolan çocuk",
+      "s3": "Telefonuna bakan yönetici",
+      "s4": "Büyükannenin ziyareti",
+      "s5": "Sınavı geçemeyen arkadaş",
+      "s6": "Ayrılıktan sonra ağlayan iş arkadaşı",
+      "s7": "İlk sunumunu bekleyen yeni çalışan",
+      "s8": "Fikrinizi sahiplenen iş arkadaşı",
+      "s9": "Tartışan iki ekip üyesi",
+      "s10": "Ödülü kazanamayan arkadaş"
+    },
+    "kinds": {
+      "feel": "Arkasındaki duyguyu aramak",
+      "suspect": "Kötüye yormak",
+      "surface": "Göründüğü kadarını okumak",
+      "care": "Duyguyu anladığını söylemek",
+      "cheer": "Neşelendirmek",
+      "fix": "Önce çözüm sunmak",
+      "both": "İki tarafı da gözetmek",
+      "push": "Kendi görüşünü öne koymak",
+      "hide": "İçine atmak"
+    },
+    "heads": {
+      "feel": {
+        "care": "Çoğunlukla yüz ifadesinin arkasındaki duyguyu aradınız; konuşurken de önce o duyguyu anladığınızı söylediniz.",
+        "cheer": "Çoğunlukla yüz ifadesinin arkasındaki duyguyu aradınız. Ama konuşurken neşelendiren sözler o duygunun önüne geçti.",
+        "fix": "Çoğunlukla yüz ifadesinin arkasındaki duyguyu aradınız. Ama konuşurken çözüm, duygunun önüne geçti.",
+        "mixed": "Çoğunlukla yüz ifadesinin arkasındaki duyguyu aradınız. Konuşurken birer kez duyguyu anladığınızı söylediniz, neşelendirdiniz ve çözüm sundunuz."
+      },
+      "suspect": {
+        "care": "Karşınızdakinin niyetini sık sık kötüye yordunuz, ama konuşmaya gelince önce onun duygusundan başladınız.",
+        "cheer": "Karşınızdakinin niyetini sık sık kötüye yordunuz; üzgün birine de önce havayı yumuşatan sözler söylediniz.",
+        "fix": "Karşınızdakinin niyetini sık sık kötüye yordunuz; üzgün birine de duygudan önce çözümden söz ettiniz.",
+        "mixed": "Karşınızdakinin niyetini sık sık kötüye yordunuz. Üzgün birine karşı birer kez duyguyu anladığınızı söylediniz, neşelendirdiniz ve çözüm sundunuz."
+      },
+      "surface": {
+        "care": "İnsanlara bakarken daha çok görünenle yetindiniz, ama konuşurken önce duygudan başladınız.",
+        "cheer": "İnsanlara bakarken daha çok görünenle yetindiniz; konuşurken de daha fazla sormak yerine neşelendirdiniz.",
+        "fix": "İnsanlara bakarken daha çok görünenle yetindiniz; konuşurken de doğrudan çözüme geçtiniz.",
+        "mixed": "İnsanlara bakarken daha çok görünenle yetindiniz. Konuşurken birer kez duyguyu anladığınızı söylediniz, neşelendirdiniz ve çözüm sundunuz."
+      },
+      "mixed": {
+        "care": "İnsanları okuma biçiminiz sahneden sahneye değişti. Yine de konuşurken çoğunlukla karşınızdakinin duygusundan başladınız.",
+        "cheer": "İnsanları okuma biçiminiz sahneden sahneye değişti. Konuşurken daha çok neşelendirmeye yöneldiniz.",
+        "fix": "İnsanları okuma biçiminiz sahneden sahneye değişti. Konuşurken daha çok çözüm sunmaya yöneldiniz.",
+        "mixed": "Ne insanları okurken ne de konuşurken tek bir yöne ağırlık verdiniz. Seçiminiz sahneden sahneye değişti."
+      }
+    },
+    "clash": {
+      "both": "Anlaşmazlıkta daha çok hem kendi durumunuzu hem karşınızdakini gözettiniz.",
+      "push": "Anlaşmazlıkta daha çok kendi görüşünüzü öne koydunuz.",
+      "hide": "Anlaşmazlıkta daha çok söylemek istediğinizi içinize attınız.",
+      "mixed": "Üç anlaşmazlıkta birer kez iki tarafı da gözettiniz, görüşünüzü öne koydunuz ve içinize attınız."
+    },
+    "tries": {
+      "suspect": "Birinin yüzü değiştiğinde nedenini tahmin etmeden önce sorun: “Bir şey mi oldu? Biraz farklı görünüyorsun.”",
+      "surface": "“İyiyim” sözü size tam inandırıcı gelmezse bir kez daha sorun: “Emin misin? Demin zorlanıyor gibiydin.”",
+      "cheer": "“Her şey yoluna girer” demeden önce kısa bir cümle ekleyin: “Çok üzülmüş olmalısın.”",
+      "fix": "Aklınıza bir çözüm gelse bile önce sorun: “Birlikte çözüm mü arayalım, yoksa sadece dinleyeyim mi?”",
+      "push": "Kendi görüşünüzü söylemeden önce karşınızdakinin dediğini tek cümleyle tekrarlayın: “Yani seni en çok takvim endişelendiriyor, öyle mi?”",
+      "hide": "İçinize attığınız bir şeyi küçük bir cümleyle söyleyin: “Deminki olay beni biraz kırdı. Bir dakika konuşabilir miyiz?”",
+      "feel": "Birinin ne hissettiğini anladığınızı düşünüyorsanız ona sorun: “Buna mı üzüldün? Yanılıyor da olabilirim.”",
+      "care": "Duyguyu anladığınızı söyledikten sonra yanında olduğunuzu da ekleyin: “Konuşmak istersen buradayım.”",
+      "both": "İki taraf da konuştuktan sonra sıradaki adımı da söyleyin: “O zaman önce şunu birlikte yapalım.”",
+      "max": "Bugünkü bir konuşmanızı düşünün. O sırada söyledikleriniz bu sahnelerdeki hangi yanıta daha yakındı?"
+    },
+    "notes": {
+      "s1": {
+        "a": "Bu yanıt gözyaşlarını da öfkenin parçası sayıyor. Uygulamaya göre “Beni hiç dinlemiyorsun” sözündeki kırgınlık eksik kalıyor.",
+        "b": "Bu yanıt öfkenin ardından gelen gözyaşlarını “Beni hiç dinlemiyorsun” sözüyle birleştiriyor. Kavga etmek isteyen birini değil, duyulmak isteyen birini görüyor.",
+        "c": "Bu yanıt gözyaşlarını bir taktik sayıyor. Sahnede bunu gösteren bir ipucu yok ve böyle bakınca kadının sözleri duyulmaz oluyor.",
+        "d": "Bu yanıt öfkeden başka bir şey olduğunu fark ediyor. Ama nedenini bilmediğini düşünmek, kadının kendi söylediği nedeni atlamak oluyor."
+      },
+      "s2": {
+        "a": "Bu yanıt boş ifadeyi kabalık sayıyor. Uygulamaya göre yine de teşekkür etmeye çalışması gözden kaçıyor.",
+        "b": "Bu yanıt kaybolan gülümsemeyi ret değil, duygu yoğunluğu olarak görüyor. Çocuk yalnızca alan taraf olduğu için uygulama suçluluğu daha yakın buldu.",
+        "c": "Bu yanıt yarım kalan “teşekkürler” sözünde, verecek bir şeyi olmamasının mahcubiyetini duyuyor. Gülümsemenin tam hediyeden sonra kaybolması da buna uyuyor.",
+        "d": "Bu yanıt aslında sevindiğini düşünüyor. Olabilir, ama uygulamaya göre boş ifadeyi ve yarım kalan sözü pek açıklamıyor."
+      },
+      "s3": {
+        "a": "Bu yanıt telefonla yüzündeki değişimi birbirine bağlıyor. Uygulama, toplantıda olduğu için duygusunu bastırmak zorunda olmasına daha çok puan verdi.",
+        "b": "Bu yanıt öfkeyi iş arkadaşına yöneltiyor. Oysa yüzü telefona baktıktan sonra değişti, arkadaşı ise yalnızca endişelendi.",
+        "c": "Bu yanıt önemli bir şey olmadığını düşünüyor. Olayı başlatan gerçekten telefon, ama can sıkıntısı yanındakini endişelendiren bir yüze pek uymuyor.",
+        "d": "Bu yanıt haberin ne olduğundan çok, o an neye dayandığına bakıyor. Herkesin önünde bunu rahatça gösteremediğini de görüyor."
+      },
+      "s4": {
+        "a": "Bu yanıt gergin gülümsemeyi büyükannenin sözleriyle birlikte okuyor. “İyi olmadığını görebiliyorum” sözüne en yakın yanıt bu.",
+        "b": "Bu yanıt gergin gülümsemeyi ziyaretten duyulan rahatsızlık sayıyor. Oysa büyükannenin dile getirdiği şey alınganlık değil, endişe.",
+        "c": "Bu yanıt büyükannenin endişesini kuruntu sayıyor. Ama sahne bize önce kızın gergin gülümsediğini söylüyor.",
+        "d": "Bu yanıt kızın henüz söylemediği bir şey olduğunu görüyor. Uygulama, gerginlikten çok gizlenen acıya puan verdi."
+      },
+      "s5": {
+        "a": "Bu yanıt moral vermek için hemen bir sonraki sınava geçiyor. “Sadece bir sınav” sözü, üzülecek bir şey yokmuş gibi duyulabilir.",
+        "b": "Bu yanıt hemen işe yarar bir şey öneriyor. Sonra faydası olabilir, ama şu an “yanlış çalıştın” gibi duyulması kolay.",
+        "c": "Bu yanıt önce yaşanan sıkıntıyı dile getiriyor, konuşup konuşmamayı arkadaşınıza bırakıyor. Öğüt de baskı da olmadığı için 3 puan aldı.",
+        "d": "Bu yanıt emeği görüyor ve hayal kırıklığına izin veriyor. 3 puanlık yanıta çok yakın; o yanıt, yanında olmayı önerdiği için bir puan fazla aldı."
+      },
+      "s6": {
+        "a": "Bu yanıt ileride daha iyisinin geleceğini söylüyor. Sevginiz ulaşıyor, ama “ağlama” sözü ağlamak yanlışmış gibi hissettirebilir.",
+        "b": "Bu yanıt herkesin yaşadığını söyleyerek rahatlatmaya çalışıyor. Gözyaşlarını durduramayan birine önemsiz bir şeymiş gibi gelebilir.",
+        "c": "Bu yanıt birlikte biraz çıkmayı öneriyor. İnce bir teklif, ama o anki ağlamaya dair bir söz yok.",
+        "d": "İş arkadaşınız ağladığı için özür diliyor, bu yanıt da özür dilemesine gerek olmadığını söylemiş oluyor. Acele ettirmiyor ve yanında kalıyor."
+      },
+      "s7": {
+        "a": "Bu yanıt ona güvendiğinizi gösteriyor. Sıcak bir söz, ama “fazla düşünme” demek her şeyi mahvetme korkusunu olduğu yerde bırakıyor.",
+        "b": "Sizin de heyecanlandığınızı söylemek utancı azaltıyor, ardından birlikte yapılacak bir iş geliyor. Hem empati hem yardım var.",
+        "c": "Bu yanıt önce tarihi düşünüyor. Eli ayağı titreyen birine “sen hazır değilsin” gibi gelebilir.",
+        "d": "Bu yanıt gerginliği gülerek dağıtmaya çalışıyor. Yakın kişiler arasında işe yarar, ama ciddi bir kaygı şakaya vurulmuş gibi de hissettirebilir."
+      },
+      "s8": {
+        "a": "Bu yanıt haksızlığı hemen orada düzeltmek istiyor. Öfke anlaşılır, ama herkesin önünde olunca fikirden çok tartışma akılda kalabilir.",
+        "b": "Bu yanıt toplantıyı kavgaya çevirmiyor; uygulama bunun için 2 puan verdi. Ama fikrin sizin olduğunu kimse öğrenmiyor ve kırgınlığı tek başınıza taşıyorsunuz.",
+        "c": "Bu yanıt iş arkadaşınızla baş başa konuşuyor, patrona da yazılı kayıt veriyor. Hem onun itibarını hem sizin payınızı koruyor.",
+        "d": "Bu yanıt fikrin sizin olduğunu hafifçe belli ediyor. Hızlı ve zekice, ama iş arkadaşınızla konuşmak yerine ima ettiği için uygulama düşük puan verdi."
+      },
+      "s9": {
+        "a": "Bu yanıt tartışmayı çabuk bitirmeye odaklanıyor. Zaman kazandırır, ama seçilmeyen taraf nedenini hiç öğrenemeyebilir.",
+        "b": "Bu yanıt durumu liderin kararıyla durduruyor. Acil bir durumda gerekebilir, ama ikisinin neden kaygılandığı duyulmadan kalıyor.",
+        "c": "Bu yanıt önce ortamı sakinleştiriyor, sonra iki tarafı sırayla dinliyor. Uygulama, ardından ortak noktayı bulup karara varan yanıta bir puan fazla verdi.",
+        "d": "Bu yanıt iki görüşü de tanıyor ve proje hedeflerine bakarak buluştukları yeri arıyor. Dinlemeyi ve karar vermeyi birlikte yapıyor."
+      },
+      "s10": {
+        "a": "Bu yanıt sevincinizi saklamıyor, uygulama da bunu olumlu buldu. Ama arkadaşınızın mutlu olması gerektiğini düşünürseniz, onun üzgün olduğunu söylemesi zorlaşır.",
+        "b": "Bu yanıt arkadaşınız için sevincinizi küçültüyor. İyi niyetten geliyor, ama ona acıma gibi gelebilir ve sizin emeğiniz de küçülür.",
+        "c": "Bu yanıt ödülü memnuniyetle alıyor, arkadaşınızın halini sonra soruyor. Uygulama, onun emeğini o anda da anmayı daha yukarı koydu; yine de böyle sessiz bir ilgiyi daha çok seven arkadaşlar da var.",
+        "d": "Bu yanıt ne sizin sevincinizi, ne arkadaşınızın emeğini, ne de baş başa bir konuşmayı atlıyor. Üçü de olduğu için uygulama 3 puan verdi."
+      }
+    }
   }
 }

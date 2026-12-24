@@ -1,9 +1,9 @@
-const CACHE_NAME = 'eq-test-v6-love-theme';
+const CACHE_NAME = 'eq-test-v7-answer-reading';
 const APP_SCOPE = '/eq-test/';
 const ASSETS = [
   '/eq-test/',
   '/eq-test/index.html',
-  '/eq-test/js/i18n.js',
+  '/eq-test/js/i18n.js?v=7',
   '/eq-test/js/locales/ko.json',
   '/eq-test/js/locales/en.json',
   '/eq-test/js/locales/ja.json',
@@ -21,7 +21,7 @@ const ASSETS = [
 
 self.addEventListener('install', event => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then(cache => cache.addAll(ASSETS))
+    caches.open(CACHE_NAME).then(cache => cache.addAll(ASSETS.map(url => new Request(url, { cache: 'reload' }))))
   );
   self.skipWaiting();
 });
