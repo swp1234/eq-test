@@ -1278,7 +1278,7 @@
       }
 
       window.addEventListener('languageChanged', launch, { once: true });
-      window.addEventListener('load', launch, { once: true });
+      document.addEventListener('DOMContentLoaded', () => setTimeout(launch, 1200), { once: true });
     }
 
     const screens = {
@@ -1780,8 +1780,8 @@
 
     scheduleEqAutoStart();
 
-    // Hide loader
-    window.addEventListener('load', () => {
+    // Hide loader. Not on window load: that waits for ad, font and analytics files, which may never answer in some countries.
+    document.addEventListener('DOMContentLoaded', () => {
       setTimeout(() => {
         $('app-loader').classList.add('hidden');
       }, 300);
