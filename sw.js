@@ -1,4 +1,4 @@
-const CACHE_NAME = 'eq-test-v11-wording';
+const CACHE_NAME = 'eq-test-v12-preview';
 const APP_SCOPE = '/eq-test/';
 const ASSETS = [
   '/eq-test/',
