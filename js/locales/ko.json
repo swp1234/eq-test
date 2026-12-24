@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "EQ 감정 읽기 챌린지 | DopaBrain",
+    "title": "EQ 테스트 - 감성지수로 보는 감정 읽기 상황 10가지 | DopaBrain",
     "description": "10가지 고정 감정 시나리오에서 응답 패턴을 돌아보세요. 작성자가 정한 0~3점 규칙을 사용하며 검증된 EQ 평가나 진단이 아닙니다."
   },
   "accessibility": {
     "skipMain": "메인으로 건너뛰기"
   },
   "app": {
-    "title": "EQ 감성지수 테스트",
+    "title": "EQ 테스트",
     "subtitle": "감정 읽기 챌린지",
     "heroTitle": "감정 읽기 챌린지"
   },

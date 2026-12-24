@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "EQ 情绪识别挑战 | DopaBrain",
+    "title": "EQ情商测试 - 10个读懂情绪的场景 | DopaBrain",
     "description": "通过10个固定情绪情境回顾你的回应方式。采用作者设定的0–3分规则，并非经过验证的EQ评估或诊断。"
   },
   "accessibility": {
     "skipMain": "跳到主要内容"
   },
   "app": {
-    "title": "EQ测试",
+    "title": "EQ情商测试",
     "subtitle": "情绪解读挑战",
     "heroTitle": "情绪解读挑战"
   },

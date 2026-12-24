@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "Défi de lecture des émotions EQ | DopaBrain",
+    "title": "Test de QE - 10 scènes pour lire les émotions | DopaBrain",
     "description": "Examinez vos réponses dans 10 situations émotionnelles fixes. Utilise une règle de 0 à 3 points définie par l’auteur ; ce n’est ni une évaluation EQ validée ni un diagnostic."
   },
   "accessibility": {
     "skipMain": "Aller au contenu principal"
   },
   "app": {
-    "title": "Test EQ",
+    "title": "Test de QE",
     "subtitle": "Défi de Lecture Émotionnelle",
     "heroTitle": "Défi de Lecture Émotionnelle"
   },
