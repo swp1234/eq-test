@@ -8,11 +8,11 @@
   },
   "app": {
     "title": "EQ Testi",
-    "subtitle": "Duygu Okuma Meydan Okuması",
-    "heroTitle": "Duygu Okuma Meydan Okuması"
+    "subtitle": "Duygu Okuma Oyunu",
+    "heroTitle": "Duygu Okuma Oyunu"
   },
   "dim": {
-    "awareness": "Öz-Farkındalık",
+    "awareness": "Öz Farkındalık",
     "empathy": "Empati",
     "social": "Sosyal Beceriler",
     "regulation": "Duygu Düzenleme"
@@ -23,8 +23,8 @@
     "chip2": "~3 dk",
     "chip3": "4 Boyut",
     "disclaimer": "⚠️ Bu etkinlik yalnızca öz değerlendirme içindir; doğrulanmış bir ölçüm veya tanı değildir.",
-    "start": "Meydan Okumayı Başlat",
-    "method": "Her yanıt, yazarın belirlediği kuralla 0–3 puan alır. Toplam senaryo puanıdır, nüfus EQ puanı değildir."
+    "start": "Oyuna Başla",
+    "method": "Her yanıt, yazarın belirlediği kuralla 0–3 puan alır. Toplam, bu senaryolardan aldığınız puandır; genel nüfusa göre hesaplanmış bir EQ puanı değildir."
   },
   "types": {
     "decoder": "Duygu Çözücü",
@@ -34,103 +34,103 @@
     "responseDesc": "En empatik yanıtı seçin",
     "responseCount": "3 tur",
     "dilemma": "Sosyal İkilem",
-    "dilemmaDesc": "Duygusal zekayla çatışmaları yönetin",
+    "dilemmaDesc": "Çatışmaları duygusal zekâyla çözün",
     "dilemmaCount": "3 tur"
   },
   "scene1": {
-    "context": "Bir kadın erkeğe kızar. Adam korkmuş görünür. Sonra kadın ağlamaya başlar.",
+    "context": "Bir kadın bir erkeğe kızıyor. Adam korkmuş görünüyor. Sonra kadın ağlamaya başlıyor.",
     "bubble": "\"Beni hiç dinlemiyorsun...\"",
     "question": "Kadın öfkesinin altında gerçekte ne hissediyor?",
     "optA": "Sadece kızgın ve kavga etmek istiyor",
-    "optB": "Duyulmadığını ve duygusal olarak ihmal edildiğini hissediyor",
+    "optB": "Dinlenmediği için yalnız ve kırgın hissediyor",
     "optC": "Gözyaşlarıyla onu manipüle etmeye çalışıyor",
-    "optD": "Hayal kırıklığı yaşıyor ama nedenini bilmiyor"
+    "optD": "Bir sıkıntısı var ama nedenini bilmiyor"
   },
   "scene2": {
-    "context": "Kız hediye verince erkek çocuk gülümser. Ama sonra ifadesi boşalır.",
+    "context": "Kız hediye verince oğlan gülümsüyor. Ama hemen ardından yüzü ifadesizleşiyor.",
     "bubble": "\"Ah... teşekkürler...\"",
-    "question": "Erkek çocuğun ifadesi neden değişti?",
+    "question": "Oğlanın yüz ifadesi neden değişti?",
     "optA": "Hediyeyi beğenmedi ve kaba davranıyor",
-    "optB": "Duygularla boğulmuş ve işliyor",
-    "optC": "Ona bir şey almadığı için suçlu hissediyor",
-    "optD": "Şaşırmış ve heyecanını gizlemeye çalışıyor"
+    "optB": "Duyguları ağır bastı, toparlamaya çalışıyor",
+    "optC": "Kendisi hediye hazırlamadığı için suçlu hissediyor",
+    "optD": "Şaşırdı ve sevincini gizlemeye çalışıyor"
   },
   "scene3": {
-    "context": "Bir yönetici toplantıda gülümsüyor. Telefonunu kontrol eder ve aniden sinirli görünür. Meslektaşı fark eder ve endişeli görünür.",
+    "context": "Toplantıda gülümseyen yönetici telefonuna bakıyor ve yüzü birden geriliyor. Yanındaki iş arkadaşı ona endişeyle bakıyor.",
     "bubble": "",
     "question": "Yöneticiye ne oluyor olabilir?",
-    "optA": "Kötü haberler sakin görünümünü bozdu",
-    "optB": "Nedensiz yere meslektaşına kızgın",
+    "optA": "Kötü bir haber, takındığı neşeli yüzü dağıttı",
+    "optB": "Ortada neden yokken iş arkadaşına kızdı",
     "optC": "Sadece sosyal medyaya bakıyordu ve sıkıldı",
-    "optD": "Profesyonel baskı altında duygusal kontrolü sürdürmekte zorlanıyor"
+    "optD": "İş ortamının baskısı altında duygularını kontrol etmekte zorlanıyor"
   },
   "scene4": {
-    "context": "Büyükanne neşeyle kızını ziyaret eder. Kızı gergin bir şekilde gülümser. Büyükannenin yüzü hüzünlenir.",
+    "context": "Büyükanne neşeyle kızını ziyarete geliyor. Kızı gergin bir şekilde gülümsüyor. Büyükannenin yüzü gölgeleniyor.",
     "bubble": "\"İyi olmadığını görebiliyorum, canım...\"",
-    "question": "Büyükanne ne hissetti?",
-    "optA": "Kızı sahte gülümsemenin ardında acı saklıyor ve büyükanne bunu görüyor",
-    "optB": "Kızı beklenmedik ziyaretten rahatsız oldu",
-    "optC": "Büyükanne olmayan sorunlar hayal ediyor",
+    "question": "Büyükanne neyi fark etti?",
+    "optA": "Kızı acısını sahte bir gülümsemenin arkasına saklıyor, büyükanne de bunu görüyor",
+    "optB": "Kızı habersiz ziyaretten rahatsız oldu",
+    "optC": "Büyükanne olmayan sorunları kafasında kuruyor",
     "optD": "Kızı annesine söylemesi gereken bir şey olduğu için gergin"
   },
   "scene5": {
-    "context": "Yakın arkadaşınız önemli bir sınavda başarısız oldu. Yenilmiş bir şekilde yalnız oturuyor.",
-    "bubble": "\"Çok çalıştım... Anlamıyorum...\"",
-    "question": "En iyi yanıt nedir?",
+    "context": "Yakın arkadaşınız önemli bir sınavı geçemedi. Omuzları çökmüş, tek başına oturuyor.",
+    "bubble": "\"Çok çalışmıştım... Anlamıyorum...\"",
+    "question": "En iyi yanıt hangisi?",
     "optA": "\"Endişelenme, sadece bir sınav. Bir dahakine geçersin!\"",
-    "optB": "\"Belki farklı bir şekilde çalışmalısın.\"",
-    "optC": "\"Çok sinir bozucu olmalı. Konuşmak istersen buradayım.\"",
-    "optD": "\"Ne kadar çok çalıştığını biliyorum. Hayal kırıklığı hissetmen normal.\""
+    "optB": "\"Bir dahakine farklı bir çalışma yöntemi denesen?\"",
+    "optC": "\"Çok üzücü olmalı. Konuşmak istersen buradayım.\"",
+    "optD": "\"Ne kadar çok çalıştığını biliyorum. Hayal kırıklığına uğraman çok normal.\""
   },
   "scene6": {
     "context": "İş arkadaşınız bir ayrılığın ardından dinlenme odasında ağlıyor.",
     "bubble": "\"Özür dilerim, gözyaşlarımı durduramıyorum...\"",
-    "question": "Duygusal olarak en zeki yanıt hangisi?",
+    "question": "Duygusal zekâsı en yüksek yanıt hangisi?",
     "optA": "\"Daha iyisini bulursun, ağlama!\"",
-    "optB": "\"Ayrılıklar normal, herkes yaşar.\"",
+    "optB": "\"Ayrılık herkesin başına gelir, geçer.\"",
     "optC": "\"Yürüyüşe çıkmak ister misin? Bazen temiz hava iyi gelir.\"",
-    "optD": "\"Ağlamak normal. Yanındayım, acele etme.\""
+    "optD": "\"Ağlayabilirsin. Yanındayım, acele etme.\""
   },
   "scene7": {
-    "context": "Yeni çalışan ilk büyük sunumundan önce belirgin şekilde tedirgin. Sürekli notlarını kontrol ediyor.",
+    "context": "Yeni çalışan, ilk büyük sunumundan önce çok tedirgin. Durmadan notlarına bakıyor.",
     "bubble": "\"Ya her şeyi mahvedersem?\"",
-    "question": "Kıdemli meslektaş olarak ne dersiniz?",
-    "optA": "\"İyi olacaksın, fazla düşünme.\"",
-    "optB": "\"Ben de ilk sunumumda gerginim. Gel birlikte ana noktaları gözden geçirelim.\"",
-    "optC": "\"Hazır değilsen belki ertelemeyi isteyebilirsin.\"",
-    "optD": "\"Herkesin iç çamaşırlarıyla oturduğunu hayal et, haha.\""
+    "question": "Daha kıdemli bir çalışan olarak ona ne dersiniz?",
+    "optA": "\"İyi geçecek, fazla düşünme.\"",
+    "optB": "\"Ben de ilk sunumumda çok heyecanlanmıştım. Gel, ana noktalara birlikte bakalım.\"",
+    "optC": "\"Hazır değilsen ertelemek daha iyi olabilir.\"",
+    "optD": "\"Herkesi iç çamaşırıyla hayal et, haha.\""
   },
   "scene8": {
-    "context": "İş arkadaşınız ekip toplantısında SİZİN fikrinizi kendisininmiş gibi sundu. Patronunuz çok beğendi.",
+    "context": "İş arkadaşınız ekip toplantısında SİZİN fikrinizi kendi fikriymiş gibi sunuyor. Patron da onu övüyor.",
     "bubble": "",
     "question": "Ne yaparsınız?",
-    "optA": "Herkesin önünde öfkeyle yüzleşmek",
+    "optA": "Herkesin önünde hemen hesap sormak",
     "optB": "Hiçbir şey söylememek ama içten içe kin beslemek",
-    "optC": "Toplantıdan sonra özel olarak kredi konusunu konuşmak, ardından orijinal notları patrona e-posta ile göndermek",
-    "optD": "Doğal bir şekilde 'Ekibin orijinal konseptimi beğenmesine sevindim' demek"
+    "optC": "Toplantıdan sonra fikrin kime ait olduğunu onunla baş başa konuşmak, sonra asıl notları patrona e-postayla göndermek",
+    "optD": "Rahat bir tavırla 'Ekibin benim ilk fikrimi beğenmesine sevindim' demek"
   },
   "scene9": {
-    "context": "İki ekip üyesi proje yönü hakkında sert tartışıyor. Diğerleri rahatsız. Siz ekip lidersiniz.",
+    "context": "İki ekip üyesi projenin yönü hakkında sert bir tartışmaya girdi. Diğerleri rahatsız. Ekip lideri sizsiniz.",
     "bubble": "",
-    "question": "Bunu nasıl ele alırsınız?",
+    "question": "Bu durumda ne yaparsınız?",
     "optA": "Katıldığınız tarafı seçip tartışmayı hızla bitirmek",
     "optB": "İkisine de tartışmayı bırakmalarını ve kararınıza uymalarını söylemek",
-    "optC": "5 dakikalık mola önermek, sonra herkesin sakin bir şekilde görüşünü açıklamasını sağlamak",
-    "optD": "Her iki bakış açısını kabul etmek, ortak nokta bulmak ve projeye hizmet eden bir uzlaşıya yönlendirmek"
+    "optC": "5 dakika ara önermek, sonra herkesin görüşünü sakince anlatmasını sağlamak",
+    "optD": "İki görüşü de tanımak, ortak noktayı bulmak ve projenin hedefine uyan bir uzlaşmaya varmak"
   },
   "scene10": {
-    "context": "Ödül kazandınız ama yarışan yakın arkadaşınız üzgün görünüyor. Herkes sizi tebrik ediyor.",
+    "context": "Bir ödül kazandınız ama sizinle yarışan yakın arkadaşınız üzgün görünüyor. Herkes sizi kutluyor.",
     "bubble": "",
-    "question": "Duygusal olarak en zeki davranış nedir?",
-    "optA": "Coşkuyla kutlamak — hak ettiniz ve arkadaşınız mutlu olmalı",
-    "optB": "Arkadaşınızı üzmemek için kazancınızı küçümsemek",
-    "optC": "Nezaketle kabul etmek, sonra arkadaşınızı özel olarak kontrol etmek",
-    "optD": "Minnetle kabul etmek, arkadaşınızın çabasını alenen takdir etmek ve özel olarak içten empati göstermek"
+    "question": "Duygusal zekâsı en yüksek davranış hangisi?",
+    "optA": "Coşkuyla kutlamak: emek verdiniz, arkadaşınız da sevinmeli",
+    "optB": "Arkadaşınız üzülmesin diye ödülünüzü önemsizmiş gibi göstermek",
+    "optC": "Ödülü teşekkürle kabul etmek, sonra arkadaşınızın hâlini baş başayken sormak",
+    "optD": "Ödülü teşekkürle kabul etmek, herkesin önünde arkadaşınızın emeğini de anmak, sonra onunla baş başa içtenlikle konuşmak"
   },
   "feedback": {
     "perfect": "Burada 3 puanlık yanıt bu.",
-    "good": "İyi okuma!",
-    "okay": "Fena değil, gözlemlemeye devam!",
+    "good": "İyi okudunuz!",
+    "okay": "Fena değil, gözlemlemeye devam edin!",
     "miss": "Zor bir soruydu!"
   },
   "result": {
@@ -295,7 +295,7 @@
       "s10": {
         "a": "Bu yanıt sevincinizi saklamıyor, uygulama da bunu olumlu buldu. Ama arkadaşınızın mutlu olması gerektiğini düşünürseniz, onun üzgün olduğunu söylemesi zorlaşır.",
         "b": "Bu yanıt arkadaşınız için sevincinizi küçültüyor. İyi niyetten geliyor, ama ona acıma gibi gelebilir ve sizin emeğiniz de küçülür.",
-        "c": "Bu yanıt ödülü memnuniyetle alıyor, arkadaşınızın halini sonra soruyor. Uygulama, onun emeğini o anda da anmayı daha yukarı koydu; yine de böyle sessiz bir ilgiyi daha çok seven arkadaşlar da var.",
+        "c": "Bu yanıt ödülü memnuniyetle alıyor, arkadaşınızın hâlini sonra soruyor. Uygulama, onun emeğini o anda da anmayı daha yukarı koydu; yine de böyle sessiz bir ilgiyi daha çok seven arkadaşlar da var.",
         "d": "Bu yanıt ne sizin sevincinizi, ne arkadaşınızın emeğini, ne de baş başa bir konuşmayı atlıyor. Üçü de olduğu için uygulama 3 puan verdi."
       }
     }

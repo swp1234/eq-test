@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "EQ-Test - 10 Szenen zum Gefühlelesen | DopaBrain",
-    "description": "Reflektieren Sie Ihre Reaktionen in 10 festen emotionalen Szenarien. Nutzt eine autorendefinierte 0–3-Punkte-Regel; keine validierte EQ-Bewertung oder Diagnose."
+    "description": "Denk über deine Reaktionen in 10 festen emotionalen Szenen nach. Nutzt eine selbst festgelegte 0–3-Punkte-Regel; keine validierte EQ-Bewertung oder Diagnose."
   },
   "accessibility": {
     "skipMain": "Zum Hauptinhalt springen"
@@ -18,7 +18,7 @@
     "regulation": "Emotionsregulation"
   },
   "intro": {
-    "desc": "Lesen Sie 10 feste emotionale Szenen und vergleichen Sie mögliche Reaktionen.",
+    "desc": "Lies 10 feste emotionale Szenen und vergleiche mögliche Reaktionen.",
     "chip1": "10 Runden",
     "chip2": "~3 Min",
     "chip3": "4 Dimensionen",
@@ -28,13 +28,13 @@
   },
   "types": {
     "decoder": "Emotions-Decoder",
-    "decoderDesc": "Lesen Sie Emoji-Szenen und identifizieren Sie verborgene Emotionen",
+    "decoderDesc": "Lies Emoji-Szenen und erkenne verborgene Gefühle",
     "decoderCount": "4 Runden",
     "response": "Beste Antwort",
-    "responseDesc": "Wählen Sie die empathischste Antwort",
+    "responseDesc": "Wähle die einfühlsamste Antwort",
     "responseCount": "3 Runden",
     "dilemma": "Soziales Dilemma",
-    "dilemmaDesc": "Navigieren Sie Konflikte mit emotionaler Intelligenz",
+    "dilemmaDesc": "Löse Konflikte mit emotionaler Intelligenz",
     "dilemmaCount": "3 Runden"
   },
   "scene1": {
@@ -56,13 +56,13 @@
     "optD": "Er ist überrascht und versucht seine Begeisterung zu verbergen"
   },
   "scene3": {
-    "context": "Ein Manager lächelt in einem Meeting. Er überprüft sein Handy und sieht plötzlich frustriert aus. Seine Kollegin bemerkt es und wirkt besorgt.",
+    "context": "Ein Manager lächelt in einem Meeting. Er schaut auf sein Handy und wirkt plötzlich frustriert. Seine Kollegin bemerkt es und wirkt besorgt.",
     "bubble": "",
     "question": "Was passiert höchstwahrscheinlich mit dem Manager?",
     "optA": "Schlechte Nachrichten haben seine ruhige Fassade durchbrochen",
     "optB": "Er ist grundlos wütend auf seine Kollegin",
     "optC": "Er hat nur Social Media durchgesehen und ist gelangweilt",
-    "optD": "Er kämpft darum, unter beruflichem Druck die emotionale Kontrolle zu bewahren"
+    "optD": "Er versucht, unter beruflichem Druck die Fassung zu bewahren"
   },
   "scene4": {
     "context": "Eine Großmutter besucht fröhlich ihre Tochter. Die Tochter lächelt nervös. Der Ausdruck der Großmutter wird traurig.",
@@ -74,7 +74,7 @@
     "optD": "Die Tochter ist nervös, weil sie ihrer Mutter etwas sagen muss"
   },
   "scene5": {
-    "context": "Ihr enger Freund ist gerade bei einer wichtigen Prüfung durchgefallen. Sitzt allein da, niedergeschlagen.",
+    "context": "Dein enger Freund ist gerade bei einer wichtigen Prüfung durchgefallen. Er sitzt niedergeschlagen allein da.",
     "bubble": "\"Ich habe so viel gelernt... Ich verstehe es nicht...\"",
     "question": "Was ist die beste Reaktion?",
     "optA": "\"Mach dir keine Sorgen, es ist nur eine Prüfung. Nächstes Mal schaffst du es!\"",
@@ -83,7 +83,7 @@
     "optD": "\"Ich weiß, wie hart du gearbeitet hast. Es ist okay, enttäuscht zu sein.\""
   },
   "scene6": {
-    "context": "Ihre Kollegin weint im Pausenraum nach einer Trennung.",
+    "context": "Deine Kollegin weint nach einer Trennung im Pausenraum.",
     "bubble": "\"Tut mir leid, ich kann nicht aufhören zu weinen...\"",
     "question": "Was ist die emotional intelligenteste Reaktion?",
     "optA": "\"Du findest jemand Besseres, wein nicht!\"",
@@ -92,37 +92,37 @@
     "optD": "\"Es ist okay zu weinen. Ich bin hier, nimm dir Zeit.\""
   },
   "scene7": {
-    "context": "Ein neuer Mitarbeiter ist sichtlich nervös vor seiner ersten großen Präsentation. Überprüft ständig seine Notizen.",
+    "context": "Ein neuer Mitarbeiter ist vor seiner ersten großen Präsentation sichtlich nervös. Er geht ständig seine Notizen durch.",
     "bubble": "\"Was ist, wenn ich alles vermassle?\"",
-    "question": "Als erfahrener Kollege, was sagen Sie?",
+    "question": "Du bist schon länger dabei. Was sagst du?",
     "optA": "\"Du schaffst das, denk nicht zu viel nach.\"",
     "optB": "\"Ich war bei meiner ersten Präsentation auch nervös. Lass uns die Kernpunkte zusammen durchgehen.\"",
     "optC": "\"Wenn du nicht vorbereitet bist, solltest du vielleicht verschieben.\"",
     "optD": "\"Stell dir einfach vor, alle sitzen in Unterwäsche da, haha.\""
   },
   "scene8": {
-    "context": "Ihr Kollege hat IHRE Idee in einem Teammeeting als seine eigene präsentiert. Ihr Chef war begeistert.",
+    "context": "Dein Kollege hat DEINE Idee in einem Teammeeting als seine eigene präsentiert. Dein Chef war begeistert.",
     "bubble": "",
-    "question": "Was tun Sie?",
+    "question": "Was tust du?",
     "optA": "Ihn sofort vor allen wütend konfrontieren",
     "optB": "Nichts sagen, aber innerlich grollen",
     "optC": "Nach dem Meeting privat über die Anerkennung sprechen, dann dem Chef die Originalnotizen per E-Mail senden",
     "optD": "Beiläufig erwähnen 'Ich freue mich, dass dem Team mein ursprüngliches Konzept gefallen hat'"
   },
   "scene9": {
-    "context": "Zwei Teammitglieder streiten hitzig über die Projektrichtung. Alle anderen fühlen sich unwohl. Sie sind der Teamleiter.",
+    "context": "Zwei Teammitglieder streiten hitzig über die Projektrichtung. Alle anderen fühlen sich unwohl. Du leitest das Team.",
     "bubble": "",
-    "question": "Wie gehen Sie damit um?",
-    "optA": "Die Seite wählen, der Sie zustimmen, um den Streit schnell zu beenden",
-    "optB": "Beiden sagen, sie sollen aufhören und Ihrer Entscheidung folgen",
+    "question": "Wie gehst du damit um?",
+    "optA": "Die Seite wählen, der du zustimmst, um den Streit schnell zu beenden",
+    "optB": "Beiden sagen, sie sollen aufhören und deiner Entscheidung folgen",
     "optC": "Eine 5-Minuten-Pause vorschlagen, dann jeden ruhig seine Sicht erklären lassen",
     "optD": "Beide Perspektiven anerkennen, Gemeinsamkeiten finden und zu einem Kompromiss führen, der den Projektzielen dient"
   },
   "scene10": {
-    "context": "Sie haben einen Preis gewonnen, aber Ihr enger Freund, der auch teilgenommen hat, ist sichtlich traurig. Andere gratulieren Ihnen.",
+    "context": "Du hast einen Preis gewonnen, aber dein enger Freund, der auch teilgenommen hat, ist sichtlich traurig. Andere gratulieren dir.",
     "bubble": "",
     "question": "Was ist die emotional intelligenteste Reaktion?",
-    "optA": "Laut feiern — Sie haben es verdient und Ihr Freund sollte sich freuen",
+    "optA": "Laut feiern, denn du hast es verdient und dein Freund sollte sich freuen",
     "optB": "Den Gewinn herunterspielen, um den Freund nicht zu verletzen",
     "optC": "Dankbar annehmen, später privat nach dem Freund sehen",
     "optD": "Dankbar annehmen, öffentlich die Leistung des Freundes würdigen, dann privat echtes Mitgefühl zeigen"
@@ -138,7 +138,7 @@
     "retry": "Erneut versuchen",
     "moreTests": "Verwandte Reflexionen",
     "boundary": "Dies sind Punkte aus 10 festen Szenarien, kein gemessener EQ-Wert und keine Diagnose.",
-    "nextPrompt": "Prüfen Sie Ihre aktuelle Stressbelastung und machen Sie aus der Reflexion einen praktischen Schritt."
+    "nextPrompt": "Prüfe deine aktuelle Stressbelastung und mach aus der Reflexion einen praktischen Schritt."
   },
   "units": {
     "pts": "Pkt"
@@ -154,18 +154,18 @@
     "p2": "Wähle, was du wirklich tun würdest, nicht was am besten klingt. Schau danach auf die Szenen, bei denen du gezögert hast, und überlege, was die andere Person gebraucht hätte. Dieses Gespräch, allein oder mit einer Vertrauensperson, ist mehr wert als die Zahl."
   },
   "reading": {
-    "best": "Ihre Szene mit den meisten Punkten",
+    "best": "Deine Szene mit den meisten Punkten",
     "worst": "Am weitesten von der 3-Punkte-Antwort entfernt",
-    "odd": "Hier sind Sie einen anderen Weg gegangen",
+    "odd": "Hier bist du einen anderen Weg gegangen",
     "try": "Etwas für heute",
     "review": "Alle zehn Szenen im Rückblick",
-    "mine": "Ihre Antwort",
+    "mine": "Deine Antwort",
     "top": "Die 3-Punkte-Antwort dieser App",
     "why": "Die 3-Punkte-Antworten hat die Person festgelegt, die diese App gemacht hat. Je nach Beziehung und Situation kann eine andere Antwort besser passen.",
-    "dimNote": "Jede Szene zählt mit voller Punktzahl für einen Hauptbereich und mit der Hälfte (gerundet) für einen zweiten. Deshalb ergeben die vier Bereiche zusammen nicht Ihre Gesamtpunktzahl.",
-    "max": "Sie haben in allen zehn Szenen die 3-Punkte-Antwort gewählt. Sie haben die Szenen also so gesehen wie die Person hinter der App. Das heißt nicht, dass jedes echte Gespräch so läuft.",
-    "zero": "Sie haben in allen zehn Szenen die 0-Punkte-Antwort gewählt. Sie und diese App haben die Szenen gegensätzlich gelesen. Das heißt nicht, dass Sie andere nicht verstehen. Unten sehen Sie, wo sich die Lesarten trennen.",
-    "steady": "In jedem der drei Teile sind Sie durchgehend bei einer einzigen Art geblieben.",
+    "dimNote": "Jede Szene zählt mit voller Punktzahl für einen Hauptbereich und mit der Hälfte (gerundet) für einen zweiten. Deshalb ergeben die vier Bereiche zusammen nicht deine Gesamtpunktzahl.",
+    "max": "Du hast in allen zehn Szenen die 3-Punkte-Antwort gewählt. Du hast die Szenen also so gesehen wie die Person hinter der App. Das heißt nicht, dass jedes echte Gespräch so läuft.",
+    "zero": "Du hast in allen zehn Szenen die 0-Punkte-Antwort gewählt. Du und diese App habt die Szenen gegensätzlich gelesen. Das heißt nicht, dass du andere nicht verstehst. Unten siehst du, wo sich die Lesarten trennen.",
+    "steady": "In jedem der drei Teile bist du durchgehend bei einer einzigen Art geblieben.",
     "flat": "Alle zehn Szenen brachten gleich viele Punkte, deshalb lässt sich keine einzelne hervorheben.",
     "read": "Andere lesen",
     "reply": "Etwas sagen",
@@ -178,7 +178,7 @@
       "s5": "Die nicht bestandene Prüfung",
       "s6": "Tränen nach der Trennung",
       "s7": "Die erste große Präsentation",
-      "s8": "Die Idee, die Ihnen genommen wurde",
+      "s8": "Die Idee, die dir genommen wurde",
       "s9": "Zwei streiten im Team",
       "s10": "Der Freund ohne Preis"
     },
@@ -195,47 +195,47 @@
     },
     "heads": {
       "feel": {
-        "care": "Sie haben meist das Gefühl hinter dem Gesicht gesucht, und auch beim Reden haben Sie zuerst dieses Gefühl angesprochen.",
-        "cheer": "Sie haben meist das Gefühl hinter dem Gesicht gesucht. Beim Reden kam dann aber die Aufmunterung vor diesem Gefühl.",
-        "fix": "Sie haben meist das Gefühl hinter dem Gesicht gesucht. Beim Reden kam dann aber die Lösung vor dem Gefühl.",
-        "mixed": "Sie haben meist das Gefühl hinter dem Gesicht gesucht. Beim Reden haben Sie je einmal das Gefühl angesprochen, aufgemuntert und eine Lösung angeboten."
+        "care": "Du hast meist das Gefühl hinter dem Gesicht gesucht, und auch beim Reden hast du zuerst dieses Gefühl angesprochen.",
+        "cheer": "Du hast meist das Gefühl hinter dem Gesicht gesucht. Beim Reden kam dann aber die Aufmunterung vor diesem Gefühl.",
+        "fix": "Du hast meist das Gefühl hinter dem Gesicht gesucht. Beim Reden kam dann aber die Lösung vor dem Gefühl.",
+        "mixed": "Du hast meist das Gefühl hinter dem Gesicht gesucht. Beim Reden hast du je einmal das Gefühl angesprochen, aufgemuntert und eine Lösung angeboten."
       },
       "suspect": {
-        "care": "Sie haben oft etwas Schlechtes vermutet. Als es ans Reden ging, haben Sie trotzdem zuerst das Gefühl der anderen Person angesprochen.",
-        "cheer": "Sie haben oft etwas Schlechtes vermutet, und wenn es jemandem schlecht ging, haben Sie zuerst etwas Aufmunterndes gesagt.",
-        "fix": "Sie haben oft etwas Schlechtes vermutet, und wenn es jemandem schlecht ging, haben Sie eher über Lösungen als über Gefühle gesprochen.",
-        "mixed": "Sie haben oft etwas Schlechtes vermutet. Wenn es jemandem schlecht ging, haben Sie je einmal das Gefühl angesprochen, aufgemuntert und eine Lösung angeboten."
+        "care": "Du hast oft etwas Schlechtes vermutet. Als es ans Reden ging, hast du trotzdem zuerst das Gefühl der anderen Person angesprochen.",
+        "cheer": "Du hast oft etwas Schlechtes vermutet, und wenn es jemandem schlecht ging, hast du zuerst etwas Aufmunterndes gesagt.",
+        "fix": "Du hast oft etwas Schlechtes vermutet, und wenn es jemandem schlecht ging, hast du eher über Lösungen als über Gefühle gesprochen.",
+        "mixed": "Du hast oft etwas Schlechtes vermutet. Wenn es jemandem schlecht ging, hast du je einmal das Gefühl angesprochen, aufgemuntert und eine Lösung angeboten."
       },
       "surface": {
-        "care": "Sie haben eher nur gelesen, was offen zu sehen war. Beim Reden haben Sie trotzdem zuerst das Gefühl angesprochen.",
-        "cheer": "Sie haben eher nur gelesen, was offen zu sehen war, und beim Reden lieber aufgemuntert als nachgefragt.",
-        "fix": "Sie haben eher nur gelesen, was offen zu sehen war, und sind beim Reden gleich zur Lösung übergegangen.",
-        "mixed": "Sie haben eher nur gelesen, was offen zu sehen war. Beim Reden haben Sie je einmal das Gefühl angesprochen, aufgemuntert und eine Lösung angeboten."
+        "care": "Du hast eher nur gelesen, was offen zu sehen war. Beim Reden hast du trotzdem zuerst das Gefühl angesprochen.",
+        "cheer": "Du hast eher nur gelesen, was offen zu sehen war, und beim Reden lieber aufgemuntert als nachgefragt.",
+        "fix": "Du hast eher nur gelesen, was offen zu sehen war, und bist beim Reden gleich zur Lösung übergegangen.",
+        "mixed": "Du hast eher nur gelesen, was offen zu sehen war. Beim Reden hast du je einmal das Gefühl angesprochen, aufgemuntert und eine Lösung angeboten."
       },
       "mixed": {
-        "care": "Wie Sie andere lesen, war von Szene zu Szene verschieden. Beim Reden haben Sie trotzdem meist mit dem Gefühl angefangen.",
-        "cheer": "Wie Sie andere lesen, war von Szene zu Szene verschieden. Beim Reden haben Sie eher aufgemuntert.",
-        "fix": "Wie Sie andere lesen, war von Szene zu Szene verschieden. Beim Reden haben Sie eher eine Lösung angeboten.",
-        "mixed": "Weder beim Lesen noch beim Reden gab es eine klare Richtung. Sie haben von Szene zu Szene anders gewählt."
+        "care": "Wie du andere liest, war von Szene zu Szene verschieden. Beim Reden hast du trotzdem meist mit dem Gefühl angefangen.",
+        "cheer": "Wie du andere liest, war von Szene zu Szene verschieden. Beim Reden hast du eher aufgemuntert.",
+        "fix": "Wie du andere liest, war von Szene zu Szene verschieden. Beim Reden hast du eher eine Lösung angeboten.",
+        "mixed": "Weder beim Lesen noch beim Reden gab es eine klare Richtung. Du hast von Szene zu Szene anders gewählt."
       }
     },
     "clash": {
-      "both": "Im Konflikt haben Sie häufiger auf Ihre eigene Position und auf die andere Person zugleich geachtet.",
-      "push": "Im Konflikt haben Sie häufiger Ihre eigene Sicht vorangestellt.",
-      "hide": "Im Konflikt haben Sie häufiger für sich behalten, was Sie sagen wollten.",
-      "mixed": "In den drei Konflikten haben Sie je einmal beide Seiten beachtet, Ihre Sicht vorangestellt und sich zurückgehalten."
+      "both": "Im Konflikt hast du häufiger auf deine eigene Position und auf die andere Person zugleich geachtet.",
+      "push": "Im Konflikt hast du häufiger deine eigene Sicht vorangestellt.",
+      "hide": "Im Konflikt hast du häufiger für dich behalten, was du sagen wolltest.",
+      "mixed": "In den drei Konflikten hast du je einmal beide Seiten beachtet, deine Sicht vorangestellt und dich zurückgehalten."
     },
     "tries": {
-      "suspect": "Wenn sich ein Gesicht verändert, fragen Sie, bevor Sie den Grund erraten: „Ist was passiert? Du wirkst gerade anders.“",
-      "surface": "Wenn ein „Alles gut“ nicht ganz echt klingt, fragen Sie noch einmal nach: „Wirklich? Vorhin sahst du mitgenommen aus.“",
-      "cheer": "Bevor Sie „Das wird schon“ sagen, setzen Sie einen kurzen Satz davor: „Das hat bestimmt wehgetan.“",
-      "fix": "Auch wenn Sie schon eine Lösung sehen, fragen Sie zuerst: „Möchtest du Ideen, oder soll ich einfach zuhören?“",
-      "push": "Bevor Sie Ihre Meinung sagen, geben Sie die andere in einem Satz wieder: „Dir macht also vor allem der Termin Sorgen, oder?“",
-      "hide": "Nehmen Sie einen Satz, den Sie heruntergeschluckt haben, und sagen Sie ihn ganz klein: „Das vorhin hat mich ein bisschen getroffen. Können wir kurz reden?“",
-      "feel": "Wenn Sie ein Gefühl vermuten, fragen Sie nach, ob es stimmt: „Ist dir das unangenehm? Vielleicht liege ich auch falsch.“",
-      "care": "Wenn Sie das Gefühl angesprochen haben, sagen Sie noch, dass Sie da sind: „Wenn du reden willst, bin ich da.“",
-      "both": "Wenn beide Seiten gesprochen haben, sagen Sie auch, wie es weitergeht: „Dann fangen wir zusammen damit an.“",
-      "max": "Denken Sie an ein Gespräch von heute. Welcher Antwort aus diesen Szenen kam das am nächsten, was Sie gesagt haben?"
+      "suspect": "Wenn sich ein Gesicht verändert, frag nach, bevor du den Grund errätst: „Ist was passiert? Du wirkst gerade anders.“",
+      "surface": "Wenn ein „Alles gut“ nicht ganz echt klingt, frag noch einmal nach: „Wirklich? Vorhin sahst du mitgenommen aus.“",
+      "cheer": "Bevor du „Das wird schon“ sagst, setz einen kurzen Satz davor: „Das hat bestimmt wehgetan.“",
+      "fix": "Auch wenn du schon eine Lösung siehst, frag zuerst: „Möchtest du Ideen, oder soll ich einfach zuhören?“",
+      "push": "Bevor du deine Meinung sagst, gib die andere in einem Satz wieder: „Dir macht also vor allem der Termin Sorgen, oder?“",
+      "hide": "Nimm einen Satz, den du heruntergeschluckt hast, und sag ihn ganz klein: „Das vorhin hat mich ein bisschen getroffen. Können wir kurz reden?“",
+      "feel": "Wenn du ein Gefühl vermutest, frag nach, ob es stimmt: „Ist dir das unangenehm? Vielleicht liege ich auch falsch.“",
+      "care": "Wenn du das Gefühl angesprochen hast, sag noch, dass du da bist: „Wenn du reden willst, bin ich da.“",
+      "both": "Wenn beide Seiten gesprochen haben, sag auch, wie es weitergeht: „Dann fangen wir zusammen damit an.“",
+      "max": "Denk an ein Gespräch von heute. Welcher Antwort aus diesen Szenen kam das am nächsten, was du gesagt hast?"
     },
     "notes": {
       "s1": {
@@ -282,8 +282,8 @@
       },
       "s8": {
         "a": "Das will die Sache sofort klarstellen. Wut ist hier verständlich, aber vor allen bleibt vielleicht eher der Streit in Erinnerung als die Idee.",
-        "b": "Das macht aus dem Meeting keinen Streit, dafür gab die App 2 Punkte. Aber niemand erfährt, dass es Ihre Idee war, und den Groll tragen Sie allein.",
-        "c": "Das klärt die Sache unter vier Augen und gibt dem Chef einen Beleg. So bleiben das Gesicht des Kollegen und Ihr Anteil gewahrt.",
+        "b": "Das macht aus dem Meeting keinen Streit, dafür gab die App 2 Punkte. Aber niemand erfährt, dass es deine Idee war, und den Groll trägst du allein.",
+        "c": "Das klärt die Sache unter vier Augen und gibt dem Chef einen Beleg. So bleiben das Gesicht des Kollegen und dein Anteil gewahrt.",
         "d": "Das reklamiert die Idee mit leichter Hand. Schnell und geschickt, aber die App bewertete niedriger, dass es bei einer Andeutung bleibt, statt mit dem Kollegen zu sprechen."
       },
       "s9": {
@@ -293,10 +293,10 @@
         "d": "Das erkennt beide Sichtweisen an und sucht anhand der Projektziele, wo sie zusammenpassen. Zuhören und Entscheiden kommen hier zusammen."
       },
       "s10": {
-        "a": "Das versteckt Ihre Freude nicht, und das gefiel der App. Wenn der Freund sich aber freuen soll, kann er schwer sagen, dass er enttäuscht ist.",
-        "b": "Das macht Ihre Freude dem Freund zuliebe kleiner. Es kommt aus Rücksicht, kann aber wie Mitleid wirken und macht auch Ihre Mühe klein.",
+        "a": "Das versteckt deine Freude nicht, und das gefiel der App. Wenn der Freund sich aber freuen soll, kann er schwer sagen, dass er enttäuscht ist.",
+        "b": "Das macht deine Freude dem Freund zuliebe kleiner. Es kommt aus Rücksicht, kann aber wie Mitleid wirken und macht auch deine Mühe klein.",
         "c": "Das nimmt den Preis dankbar an und sieht später nach dem Freund. Die App setzte es höher, seine Leistung gleich vor allen zu erwähnen. Manche Freunde schätzen die leise Art aber mehr.",
-        "d": "Das lässt weder Ihre Freude noch die Leistung des Freundes noch das Gespräch zu zweit aus. Weil alle drei dabei sind, gab die App 3 Punkte."
+        "d": "Das lässt weder deine Freude noch die Leistung des Freundes noch das Gespräch zu zweit aus. Weil alle drei dabei sind, gab die App 3 Punkte."
       }
     }
   }

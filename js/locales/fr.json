@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Test de QE - 10 scènes pour lire les émotions | DopaBrain",
-    "description": "Examinez vos réponses dans 10 situations émotionnelles fixes. Utilise une règle de 0 à 3 points définie par l’auteur ; ce n’est ni une évaluation EQ validée ni un diagnostic."
+    "description": "Examinez vos réponses dans 10 situations émotionnelles fixes. Utilise une règle de 0 à 3 points définie par l’auteur ; ce n’est ni une évaluation du QE validée ni un diagnostic."
   },
   "accessibility": {
     "skipMain": "Aller au contenu principal"
@@ -19,23 +19,23 @@
   },
   "intro": {
     "desc": "Lisez 10 scènes émotionnelles fixes et comparez les réponses que vous choisiriez.",
-    "chip1": "10 Rounds",
+    "chip1": "10 manches",
     "chip2": "~3 min",
     "chip3": "4 Dimensions",
     "disclaimer": "⚠️ Cette activité sert uniquement à la réflexion personnelle ; ce n’est ni une évaluation validée ni un diagnostic.",
     "start": "Commencer le défi",
-    "method": "Chaque réponse reçoit 0 à 3 points selon une règle de l’auteur. Le total correspond aux scénarios, pas à un score EQ de population."
+    "method": "Chaque réponse reçoit 0 à 3 points selon une règle de l’auteur. Le total correspond aux scénarios, pas à un QE comparé à la population."
   },
   "types": {
     "decoder": "Décodeur d'émotions",
     "decoderDesc": "Lisez les scènes emoji et identifiez les émotions cachées",
-    "decoderCount": "4 rounds",
+    "decoderCount": "4 manches",
     "response": "Meilleure réponse",
     "responseDesc": "Choisissez la réponse la plus empathique",
-    "responseCount": "3 rounds",
+    "responseCount": "3 manches",
     "dilemma": "Dilemme social",
-    "dilemmaDesc": "Naviguez les conflits avec intelligence émotionnelle",
-    "dilemmaCount": "3 rounds"
+    "dilemmaDesc": "Gérez les conflits avec intelligence émotionnelle",
+    "dilemmaCount": "3 manches"
   },
   "scene1": {
     "context": "Une femme se met en colère contre un homme. Il a l'air effrayé. Puis elle commence à pleurer.",
@@ -51,18 +51,18 @@
     "bubble": "\"Oh... merci...\"",
     "question": "Pourquoi l'expression du garçon a-t-elle changé ?",
     "optA": "Il n'aime pas le cadeau et est impoli",
-    "optB": "Il est submergé et traite ses émotions",
+    "optB": "Il est submergé et met de l’ordre dans ses émotions",
     "optC": "Il se sent coupable de ne rien avoir pour elle",
     "optD": "Il est surpris et essaie de cacher son enthousiasme"
   },
   "scene3": {
-    "context": "Un manager sourit en réunion. Il vérifie son téléphone et semble soudain frustré. Sa collègue le remarque et paraît inquiète.",
+    "context": "Un manager sourit en réunion. Il regarde son téléphone et semble soudain contrarié. Sa collègue le remarque et paraît inquiète.",
     "bubble": "",
     "question": "Que se passe-t-il probablement avec le manager ?",
     "optA": "De mauvaises nouvelles ont brisé sa façade calme",
     "optB": "Il est en colère contre sa collègue sans raison",
     "optC": "Il regardait les réseaux sociaux et s'est ennuyé",
-    "optD": "Il lutte pour maintenir son contrôle émotionnel sous la pression professionnelle"
+    "optD": "Il essaie de garder son calme malgré la pression professionnelle"
   },
   "scene4": {
     "context": "Une grand-mère rend visite joyeusement à sa fille. La fille sourit nerveusement. L'expression de la grand-mère s'attriste.",
@@ -80,12 +80,12 @@
     "optA": "\"Ne t'inquiète pas, ce n'est qu'un examen. Tu réussiras la prochaine fois !\"",
     "optB": "\"Tu devrais peut-être étudier différemment.\"",
     "optC": "\"Ça doit être vraiment frustrant. Je suis là si tu veux en parler.\"",
-    "optD": "\"Je sais à quel point tu as travaillé. C'est normal d'être déçu.\""
+    "optD": "\"Je sais à quel point tu as travaillé. C'est normal que tu ressentes de la déception.\""
   },
   "scene6": {
     "context": "Votre collègue pleure dans la salle de pause après une rupture.",
     "bubble": "\"Pardon, je n'arrive pas à arrêter de pleurer...\"",
-    "question": "Quelle est la réponse la plus émotionnellement intelligente ?",
+    "question": "Quelle réponse montre le plus d’intelligence émotionnelle ?",
     "optA": "\"Tu trouveras mieux, ne pleure pas !\"",
     "optB": "\"Les ruptures sont normales, tout le monde passe par là.\"",
     "optC": "\"Tu veux aller marcher ? L'air frais aide parfois.\"",
@@ -94,42 +94,42 @@
   "scene7": {
     "context": "Un nouvel employé est visiblement anxieux avant sa première grande présentation. Il vérifie constamment ses notes.",
     "bubble": "\"Et si je gâche tout ?\"",
-    "question": "En tant que collègue senior, que dites-vous ?",
+    "question": "Vous êtes là depuis plus longtemps. Que dites-vous ?",
     "optA": "\"Ça va aller, ne réfléchis pas trop.\"",
-    "optB": "\"J'étais aussi nerveux pour ma première présentation. Passons en revue tes points clés ensemble.\"",
-    "optC": "\"Si tu n'es pas prêt, tu devrais peut-être reporter.\"",
+    "optB": "\"J'avais le trac aussi pour ma première présentation. On revoit tes points clés ensemble ?\"",
+    "optC": "\"Si tu ne te sens pas d'attaque, tu devrais peut-être reporter.\"",
     "optD": "\"Imagine tout le monde en sous-vêtements, haha.\""
   },
   "scene8": {
     "context": "Votre collègue s'est attribué VOTRE idée lors d'une réunion d'équipe. Votre patron a adoré et l'a félicité.",
     "bubble": "",
     "question": "Que faites-vous ?",
-    "optA": "Le confronter avec colère devant tout le monde",
-    "optB": "Ne rien dire mais garder du ressentiment pour toujours",
-    "optC": "Après la réunion, discuter en privé du crédit, puis envoyer vos notes originales au patron",
-    "optD": "Mentionner naturellement 'Je suis content que l'équipe ait aimé mon concept original'"
+    "optA": "S’en prendre à lui avec colère, devant tout le monde",
+    "optB": "Ne rien dire mais garder de la rancœur",
+    "optC": "Après la réunion, lui parler en privé de la paternité de l’idée, puis envoyer vos notes originales au patron",
+    "optD": "Glisser naturellement : « Ça me fait plaisir que l'équipe ait aimé mon idée de départ »"
   },
   "scene9": {
-    "context": "Deux membres de l'équipe se disputent vivement sur la direction du projet. Les autres sont mal à l'aise. Vous êtes le chef d'équipe.",
+    "context": "Deux membres de l'équipe se disputent vivement sur la direction du projet. Les autres sont mal à l'aise. C'est vous qui dirigez l'équipe.",
     "bubble": "",
     "question": "Comment gérez-vous cela ?",
-    "optA": "Choisir le côté avec lequel vous êtes d'accord pour finir vite",
+    "optA": "Choisir le camp qui vous convainc pour en finir vite",
     "optB": "Leur dire d'arrêter de se disputer et de suivre votre décision",
     "optC": "Suggérer une pause de 5 minutes, puis laisser chacun expliquer calmement son point de vue",
-    "optD": "Reconnaître les deux perspectives, trouver un terrain commun et guider vers un compromis servant les objectifs du projet"
+    "optD": "Reconnaître les deux points de vue, trouver un terrain commun et guider vers un compromis utile au projet"
   },
   "scene10": {
     "context": "Vous avez gagné un prix mais votre ami proche qui a aussi participé est visiblement déçu. Les gens vous félicitent.",
     "bubble": "",
-    "question": "Quelle est la façon la plus émotionnellement intelligente de réagir ?",
-    "optA": "Célébrer bruyamment — vous l'avez mérité et votre ami devrait être content",
+    "question": "Quelle réaction montre le plus d’intelligence émotionnelle ?",
+    "optA": "Célébrer bruyamment : vous l'avez mérité et votre ami devrait être content",
     "optB": "Minimiser votre victoire pour ne pas le blesser",
     "optC": "Accepter avec gratitude, puis prendre des nouvelles de votre ami en privé",
     "optD": "Accepter avec gratitude, reconnaître publiquement les efforts de votre ami, puis le contacter en privé avec une empathie sincère"
   },
   "feedback": {
     "perfect": "C’est ici la réponse à 3 points.",
-    "good": "Bonne lecture !",
+    "good": "Bien vu !",
     "okay": "Pas mal, continuez d'observer !",
     "miss": "Question difficile !"
   },
@@ -137,7 +137,7 @@
     "dimTitle": "Répartition des points",
     "retry": "Réessayer",
     "moreTests": "Réflexions associées",
-    "boundary": "Ce sont les points de 10 scénarios fixes, pas un niveau d’EQ mesuré ni un diagnostic.",
+    "boundary": "Ce sont les points de 10 scénarios fixes, pas un niveau de QE mesuré ni un diagnostic.",
     "nextPrompt": "Vérifiez votre charge de stress actuelle et transformez la réflexion en une action concrète."
   },
   "units": {
@@ -151,7 +151,7 @@
   "help": {
     "title": "Comment les points sont comptés et à quoi ils servent",
     "p1": "Chacune des dix scènes donne de 0 à 3 points, soit 30 au maximum. Quatre demandent ce qu’une personne peut ressentir, trois comment vous répondriez et trois vous placent au milieu d’un conflit.",
-    "p2": "Choisissez ce que vous feriez vraiment, pas ce qui sonne le mieux. Revenez ensuite aux scènes où vous avez hésité et demandez-vous de quoi l’autre avait besoin. Cet échange, seul ou avec une personne de confiance, compte plus que le nombre."
+    "p2": "Choisissez ce que vous feriez vraiment, pas ce qui sonne le mieux. Revenez ensuite aux scènes où vous avez hésité et demandez-vous de quoi l’autre avait besoin. Y réfléchir, au calme ou avec une personne de confiance, compte plus que le nombre."
   },
   "reading": {
     "best": "Votre scène la mieux notée",

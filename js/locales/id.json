@@ -24,17 +24,17 @@
     "chip3": "4 Dimensi",
     "disclaimer": "⚠️ Aktivitas ini hanya untuk refleksi diri, bukan penilaian tervalidasi atau diagnosis.",
     "start": "Mulai Tantangan",
-    "method": "Setiap jawaban mendapat 0–3 poin berdasarkan aturan penulis. Totalnya adalah poin skenario, bukan skor EQ populasi."
+    "method": "Setiap jawaban mendapat 0–3 poin berdasarkan aturan penulis. Totalnya adalah poin skenario, bukan skor EQ yang dibandingkan dengan masyarakat umum."
   },
   "types": {
-    "decoder": "Dekoder Emosi",
-    "decoderDesc": "Baca adegan emoji dan identifikasi emosi tersembunyi",
+    "decoder": "Pemecah Kode Emosi",
+    "decoderDesc": "Baca adegan emoji dan temukan emosi yang tersembunyi",
     "decoderCount": "4 ronde",
     "response": "Respons Terbaik",
     "responseDesc": "Pilih respons yang paling empatik",
     "responseCount": "3 ronde",
     "dilemma": "Dilema Sosial",
-    "dilemmaDesc": "Navigasi konflik dengan kecerdasan emosional",
+    "dilemmaDesc": "Atasi konflik dengan kecerdasan emosional",
     "dilemmaCount": "3 ronde"
   },
   "scene1": {
@@ -42,103 +42,103 @@
     "bubble": "\"Kamu tidak pernah mendengarkan aku...\"",
     "question": "Apa yang sebenarnya dirasakan wanita itu di balik kemarahannya?",
     "optA": "Dia hanya marah dan ingin bertengkar",
-    "optB": "Dia merasa tidak didengarkan dan diabaikan secara emosional",
+    "optB": "Dia merasa tidak didengarkan, kesepian, dan sakit hati",
     "optC": "Dia mencoba memanipulasi dengan air mata",
-    "optD": "Dia frustrasi tapi tidak tahu kenapa"
+    "optD": "Dia kesal tapi tidak tahu kenapa"
   },
   "scene2": {
     "context": "Seorang anak laki-laki tersenyum saat anak perempuan memberi hadiah. Tapi kemudian ekspresinya menjadi kosong.",
     "bubble": "\"Oh... terima kasih...\"",
     "question": "Mengapa ekspresi anak laki-laki itu berubah?",
     "optA": "Dia tidak suka hadiahnya dan bersikap kasar",
-    "optB": "Dia kewalahan dan sedang memproses emosinya",
-    "optC": "Dia merasa bersalah karena tidak memberi apa-apa",
-    "optD": "Dia terkejut dan mencoba menyembunyikan kegembiraannya"
+    "optB": "Perasaannya meluap dan dia sedang mencernanya",
+    "optC": "Dia merasa bersalah karena tidak menyiapkan hadiah",
+    "optD": "Dia terkejut dan mencoba menyembunyikan rasa senangnya"
   },
   "scene3": {
-    "context": "Seorang manajer tersenyum dalam rapat. Dia memeriksa ponselnya dan tiba-tiba terlihat frustrasi. Rekannya memperhatikan dan terlihat khawatir.",
+    "context": "Seorang manajer tersenyum dalam rapat. Dia melihat ponselnya dan wajahnya mendadak tegang. Rekan di sebelahnya memandang dengan khawatir.",
     "bubble": "",
     "question": "Apa yang paling mungkin terjadi pada manajer itu?",
-    "optA": "Dia menerima berita buruk yang meruntuhkan fasad tenangnya",
+    "optA": "Kabar buruk membuat wajah cerianya runtuh",
     "optB": "Dia marah pada rekannya tanpa alasan",
     "optC": "Dia hanya melihat media sosial dan bosan",
-    "optD": "Dia berjuang mempertahankan kontrol emosi di bawah tekanan profesional"
+    "optD": "Dia kesulitan menahan emosi di tengah tekanan kerja"
   },
   "scene4": {
-    "context": "Nenek dengan ceria mengunjungi putrinya. Putrinya tersenyum gugup. Ekspresi nenek menjadi sedih.",
+    "context": "Nenek dengan ceria mengunjungi putrinya. Putrinya tersenyum gugup. Raut wajah nenek berubah muram.",
     "bubble": "\"Nenek tahu kamu sedang tidak baik-baik saja, sayang...\"",
-    "question": "Apa yang dirasakan nenek?",
+    "question": "Apa yang ditangkap nenek?",
     "optA": "Putrinya menyembunyikan rasa sakit di balik senyum palsu, dan nenek melihat itu",
-    "optB": "Putrinya terganggu dengan kunjungan mendadak",
+    "optB": "Putrinya terganggu karena kunjungan mendadak",
     "optC": "Nenek membayangkan masalah yang tidak ada",
-    "optD": "Putrinya gugup karena ada sesuatu yang perlu disampaikan"
+    "optD": "Putrinya gugup karena ada sesuatu yang ingin disampaikan"
   },
   "scene5": {
-    "context": "Teman dekat Anda baru saja gagal ujian penting. Duduk sendirian terlihat terpuruk.",
-    "bubble": "\"Aku belajar sangat keras... Aku tidak mengerti...\"",
-    "question": "Apa respons terbaik?",
+    "context": "Teman dekat Anda baru saja gagal dalam ujian penting. Dia duduk sendirian dan terlihat lesu.",
+    "bubble": "\"Padahal aku sudah belajar keras... Aku tidak mengerti...\"",
+    "question": "Respons mana yang terbaik?",
     "optA": "\"Jangan khawatir, ini cuma satu ujian. Pasti lulus di kesempatan berikutnya!\"",
-    "optB": "\"Mungkin kamu harus belajar dengan cara berbeda.\"",
+    "optB": "\"Lain kali coba cara belajar yang berbeda, gimana?\"",
     "optC": "\"Pasti sangat mengecewakan. Aku di sini kalau kamu mau cerita.\"",
     "optD": "\"Aku tahu betapa kerasnya kamu belajar. Wajar kalau kecewa.\""
   },
   "scene6": {
     "context": "Rekan kerja Anda menangis di ruang istirahat setelah putus cinta.",
     "bubble": "\"Maaf, aku tidak bisa berhenti menangis...\"",
-    "question": "Apa respons yang paling cerdas secara emosional?",
+    "question": "Respons mana yang paling cerdas secara emosional?",
     "optA": "\"Kamu pasti ketemu yang lebih baik, jangan nangis!\"",
     "optB": "\"Putus itu biasa, semua orang pernah mengalaminya.\"",
-    "optC": "\"Mau jalan-jalan? Udara segar kadang membantu.\"",
+    "optC": "\"Mau jalan sebentar? Udara segar kadang membantu.\"",
     "optD": "\"Nggak apa-apa menangis. Aku di sini, pelan-pelan saja.\""
   },
   "scene7": {
-    "context": "Karyawan baru terlihat cemas sebelum presentasi besar pertamanya. Terus memeriksa catatannya.",
+    "context": "Karyawan baru cemas menjelang presentasi besar pertamanya. Dia terus memeriksa catatannya.",
     "bubble": "\"Bagaimana kalau aku mengacaukan semuanya?\"",
     "question": "Sebagai rekan senior, apa yang Anda katakan?",
     "optA": "\"Pasti lancar kok, jangan terlalu mikir.\"",
-    "optB": "\"Aku juga gugup saat presentasi pertama. Yuk kita review poin-poin pentingnya bareng.\"",
+    "optB": "\"Aku juga gugup waktu presentasi pertama. Yuk, kita cek poin pentingnya bareng.\"",
     "optC": "\"Kalau belum siap, mungkin lebih baik dijadwal ulang.\"",
-    "optD": "\"Bayangkan saja semua orang pakai celana dalam, haha.\""
+    "optD": "\"Bayangkan saja semua orang cuma pakai baju dalam, haha.\""
   },
   "scene8": {
-    "context": "Rekan kerja mengambil kredit atas ide ANDA dalam rapat tim. Bos menyukainya dan memuji dia.",
+    "context": "Di rapat tim, rekan kerja menyampaikan ide ANDA seolah itu idenya sendiri. Bos memujinya.",
     "bubble": "",
     "question": "Apa yang Anda lakukan?",
-    "optA": "Langsung konfrontasi marah di depan semua orang",
-    "optB": "Diam saja tapi menyimpan dendam selamanya",
-    "optC": "Setelah rapat, bicara pribadi soal kredit, lalu email catatan asli ke bos",
-    "optD": "Dengan santai menyebut 'Senang tim menyukai konsep asli saya'"
+    "optA": "Langsung menuntut penjelasan di depan semua orang",
+    "optB": "Diam saja tapi memendam kesal dalam hati",
+    "optC": "Setelah rapat, bicara berdua soal siapa pemilik idenya, lalu mengirim catatan asli ke bos lewat email",
+    "optD": "Dengan santai bilang 'Senang tim menyukai konsep awal saya'"
   },
   "scene9": {
-    "context": "Dua anggota tim berdebat sengit soal arah proyek. Yang lain merasa tidak nyaman. Anda adalah pemimpin tim.",
+    "context": "Dua anggota tim berdebat sengit soal arah proyek. Yang lain merasa tidak nyaman. Anda pemimpin timnya.",
     "bubble": "",
-    "question": "Bagaimana Anda menangani ini?",
-    "optA": "Pilih pihak yang Anda setujui untuk mengakhiri perdebatan",
-    "optB": "Suruh keduanya berhenti berdebat dan ikuti keputusan Anda",
-    "optC": "Sarankan istirahat 5 menit, lalu minta masing-masing menjelaskan dengan tenang",
-    "optD": "Akui kedua perspektif, temukan kesamaan, dan arahkan ke kompromi yang melayani tujuan proyek"
+    "question": "Bagaimana Anda menanganinya?",
+    "optA": "Memilih pihak yang Anda setujui supaya cepat selesai",
+    "optB": "Menyuruh keduanya berhenti dan mengikuti keputusan Anda",
+    "optC": "Mengusulkan istirahat 5 menit, lalu meminta masing-masing menjelaskan dengan tenang",
+    "optD": "Mengakui kedua pendapat, mencari titik temu, dan mengarahkan ke kompromi yang sesuai dengan tujuan proyek"
   },
   "scene10": {
-    "context": "Anda menang penghargaan tapi teman dekat yang juga berkompetisi terlihat sedih. Orang-orang memberi selamat.",
+    "context": "Anda mendapat penghargaan, tetapi teman dekat yang ikut bersaing terlihat sedih. Orang-orang memberi Anda selamat.",
     "bubble": "",
-    "question": "Apa cara paling cerdas secara emosional?",
-    "optA": "Rayakan dengan meriah — Anda berhak dan teman harus ikut senang",
-    "optB": "Kecilkan kemenangan agar teman tidak sakit hati",
-    "optC": "Terima dengan anggun, lalu cek kondisi teman secara pribadi nanti",
-    "optD": "Terima dengan rasa syukur, akui usaha teman di depan umum, lalu hubungi dengan empati tulus secara pribadi"
+    "question": "Sikap mana yang paling cerdas secara emosional?",
+    "optA": "Merayakannya dengan meriah: ini hasil usaha Anda, teman juga harus ikut senang",
+    "optB": "Mengecilkan kemenangan Anda agar teman tidak sakit hati",
+    "optC": "Menerimanya dengan senang, lalu menanyakan kabar teman secara pribadi nanti",
+    "optD": "Menerimanya dengan syukur, menyebut usaha teman di depan umum, lalu berbicara tulus berdua dengannya"
   },
   "feedback": {
     "perfect": "Di sini, inilah jawaban 3 poinnya.",
-    "good": "Bacaan bagus!",
+    "good": "Anda membacanya dengan baik!",
     "okay": "Lumayan, terus amati!",
-    "miss": "Pertanyaan tricky!"
+    "miss": "Pertanyaan ini memang sulit!"
   },
   "result": {
     "dimTitle": "Distribusi poin skenario",
     "retry": "Coba Lagi",
     "moreTests": "Refleksi terkait",
     "boundary": "Ini adalah poin dari 10 skenario tetap, bukan tingkat EQ terukur atau diagnosis.",
-    "nextPrompt": "Periksa beban stres saat ini dan ubah refleksi menjadi satu langkah praktis."
+    "nextPrompt": "Periksa beban stres Anda saat ini dan ubah refleksi menjadi satu langkah praktis."
   },
   "units": {
     "pts": "poin"
