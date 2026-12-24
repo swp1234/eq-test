@@ -1,4 +1,4 @@
-const CACHE_NAME = 'eq-test-v7-answer-reading';
+const CACHE_NAME = 'eq-test-v8-answer-reading';
 const APP_SCOPE = '/eq-test/';
 const ASSETS = [
   '/eq-test/',
