@@ -1,9 +1,9 @@
-const CACHE_NAME = 'eq-test-v14-send';
+const CACHE_NAME = 'eq-test-v15-tap';
 const APP_SCOPE = '/eq-test/';
 const ASSETS = [
   '/eq-test/',
   '/eq-test/index.html',
-  '/eq-test/js/i18n.js?v=7',
+  '/eq-test/js/i18n.js?v=8',
   '/eq-test/js/locales/ko.json',
   '/eq-test/js/locales/en.json',
   '/eq-test/js/locales/ja.json',
