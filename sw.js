@@ -1,4 +1,4 @@
-const CACHE_NAME = 'eq-test-v16-store';
+const CACHE_NAME = 'eq-test-v17-offline';
 const APP_SCOPE = '/eq-test/';
 const ASSETS = [
   '/eq-test/',
@@ -29,7 +29,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys =>
-      Promise.all(keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k)))
+      Promise.all(keys.filter(k => k.startsWith('eq-test-') && k !== CACHE_NAME).map(k => caches.delete(k)))
     )
   );
   self.clients.claim();
