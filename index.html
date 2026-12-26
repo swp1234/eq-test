@@ -1749,17 +1749,17 @@
 
     // The link names the language only; no answer or score goes with it.
     $('btn-share').addEventListener('click', async () => {
-      const text = window.i18n.t('invite.text');
+      const text = i18n.t('invite.text');
       const url = 'https://dopabrain.com/eq-test/?lang=' + document.documentElement.lang;
       const status = $('share-status');
       status.textContent = '';
       try {
         if (navigator.share) await navigator.share({ title: document.title, text, url });
-        else if (await SaveShare.copy(text + ' ' + url)) status.textContent = window.i18n.t('invite.copied');
+        else if (await SaveShare.copy(text + ' ' + url)) status.textContent = i18n.t('invite.copied');
         else return;
         trackEqEvent('eq_share', {});
       } catch (error) {
-        if (error && error.name !== 'AbortError' && await SaveShare.copy(text + ' ' + url)) status.textContent = window.i18n.t('invite.copied');
+        if (error && error.name !== 'AbortError' && await SaveShare.copy(text + ' ' + url)) status.textContent = i18n.t('invite.copied');
       }
     });
 
