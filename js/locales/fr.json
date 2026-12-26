@@ -299,5 +299,10 @@
         "d": "Cette réponse n’oublie ni votre joie, ni les efforts de votre ami, ni un échange à deux. L’appli lui a donné 3 points parce que les trois y sont."
       }
     }
+  },
+  "invite": {
+    "send": "Envoyer le test à des amis",
+    "text": "Savez-vous lire l’émotion derrière un visage ou une phrase ? Essayez dix scènes.",
+    "copied": "Lien copié."
   }
 }

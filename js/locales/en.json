@@ -299,5 +299,10 @@
         "d": "This leaves out neither your joy, nor your friend's effort, nor a talk between the two of you. The app gave it 3 points for covering all three."
       }
     }
+  },
+  "invite": {
+    "send": "Send the test to friends",
+    "text": "How well do you read the feeling behind a face or a sentence? Try ten scenes.",
+    "copied": "Link copied."
   }
 }

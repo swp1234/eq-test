@@ -299,5 +299,10 @@
         "d": "Esta respuesta no deja fuera tu alegría, ni el esfuerzo de tu amigo, ni una charla entre los dos. La app le dio 3 puntos por reunir las tres cosas."
       }
     }
+  },
+  "invite": {
+    "send": "Enviar el test a amigos",
+    "text": "¿Qué tal lees lo que hay detrás de una cara o una frase? Prueba diez escenas.",
+    "copied": "Enlace copiado."
   }
 }

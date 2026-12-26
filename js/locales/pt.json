@@ -299,5 +299,10 @@
         "d": "Esta resposta não deixa de fora a sua alegria, nem o esforço do amigo, nem uma conversa entre os dois. O app deu 3 pontos por ter as três coisas."
       }
     }
+  },
+  "invite": {
+    "send": "Enviar o teste a amigos",
+    "text": "Você lê bem o que há por trás de um rosto ou de uma frase? Tente dez cenas.",
+    "copied": "Link copiado."
   }
 }

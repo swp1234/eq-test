@@ -299,5 +299,10 @@
         "d": "Das lässt weder deine Freude noch die Leistung des Freundes noch das Gespräch zu zweit aus. Weil alle drei dabei sind, gab die App 3 Punkte."
       }
     }
+  },
+  "invite": {
+    "send": "Test an Freunde schicken",
+    "text": "Wie gut liest du das Gefühl hinter einem Gesicht oder einem Satz? Probier zehn Szenen.",
+    "copied": "Link kopiert."
   }
 }

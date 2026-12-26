@@ -299,5 +299,10 @@
         "d": "Bu yanıt ne sizin sevincinizi, ne arkadaşınızın emeğini, ne de baş başa bir konuşmayı atlıyor. Üçü de olduğu için uygulama 3 puan verdi."
       }
     }
+  },
+  "invite": {
+    "send": "Testi arkadaşlarına gönder",
+    "text": "Bir yüzün ya da sözün ardındaki duyguyu ne kadar iyi okuyorsun? On sahneyi dene.",
+    "copied": "Bağlantı kopyalandı."
   }
 }

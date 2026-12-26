@@ -299,5 +299,10 @@
         "d": "Jawaban ini tidak melewatkan rasa senang Anda, usaha teman, maupun obrolan berdua. Karena ketiganya ada, aplikasi ini memberi 3 poin."
       }
     }
+  },
+  "invite": {
+    "send": "Kirim tes ke teman",
+    "text": "Seberapa jago kamu membaca perasaan di balik wajah dan kata-kata? Coba sepuluh adegan.",
+    "copied": "Tautan sudah disalin."
   }
 }

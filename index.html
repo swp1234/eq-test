@@ -35,7 +35,7 @@
 
   <title data-i18n="meta.title">EQ Test - 10 Emotion Reading Scenes | DopaBrain</title>
   <meta name="description" data-i18n="meta.description" content="Try 10 fixed emotional scenarios and review your response pattern. Uses an author-defined 0–3 point rule; not a validated EQ assessment or diagnosis.">
-  <meta name="dateModified" content="2026-12-25">
+  <meta name="dateModified" content="2026-12-27">
 
   <link rel="canonical" href="https://dopabrain.com/eq-test/">
   <meta name="theme-color" content="#DFEAF6">
@@ -82,7 +82,7 @@
     "name": "EQ Test",
     "description": "A private reflection activity with 10 fixed emotional scenarios and a published 0–3 point rule",
     "url": "https://dopabrain.com/eq-test/",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-27",
     "image": "https://dopabrain.com/portal/img/share/eq-test.png",
     "applicationCategory": "LifestyleApplication",
     "educationalLevel": "All",
@@ -779,6 +779,8 @@
       font-size: 0.82rem;
       line-height: 1.55;
     }
+    .send-row { margin: 20px 0 0; }
+    .send-status { margin: 8px 0 20px; font-size: 14px; text-align: center; color: var(--text-dim); }
     .result-primary-action {
       margin: 0 0 24px;
       padding: 18px;
@@ -1060,6 +1062,11 @@
 
       <div class="reading-core" id="reading-core" data-answer-reading></div>
 
+      <div class="send-row one">
+        <button class="btn btn-primary" id="btn-share" type="button" data-i18n="invite.send">Send the test to friends</button>
+      </div>
+      <p class="send-status" id="share-status" role="status"></p>
+
       <div class="result-primary-action" id="result-primary-action">
         <p data-i18n="result.nextPrompt">Turn the reflection into one practical next step by checking your current stress load.</p>
         <a href="/stress-check/" class="btn btn-primary" id="btn-next" data-target-slug="stress-check" data-i18n="related.stressCheck">Stress Check</a>
@@ -1100,7 +1107,8 @@
     <div class="feedback-msg" id="feedback-msg"></div>
   </div>
 
-  <script src="js/i18n.js?v=7"></script>
+  <script src="/portal/js/save-share.js?v=3"></script>
+  <script src="js/i18n.js?v=8"></script>
   <script>
   (() => {
     'use strict';
@@ -1739,7 +1747,24 @@
 
     $('btn-start').addEventListener('click', () => startQuiz('intro_button'));
 
+    // The link names the language only; no answer or score goes with it.
+    $('btn-share').addEventListener('click', async () => {
+      const text = window.i18n.t('invite.text');
+      const url = 'https://dopabrain.com/eq-test/?lang=' + document.documentElement.lang;
+      const status = $('share-status');
+      status.textContent = '';
+      try {
+        if (navigator.share) await navigator.share({ title: document.title, text, url });
+        else if (await SaveShare.copy(text + ' ' + url)) status.textContent = window.i18n.t('invite.copied');
+        else return;
+        trackEqEvent('eq_share', {});
+      } catch (error) {
+        if (error && error.name !== 'AbortError' && await SaveShare.copy(text + ' ' + url)) status.textContent = window.i18n.t('invite.copied');
+      }
+    });
+
     $('btn-retry').addEventListener('click', () => {
+      $('share-status').textContent = '';
       currentRound = 0;
       roundScores = new Array(SCENES.length).fill(0);
       picks = [];
