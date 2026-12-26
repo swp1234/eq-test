@@ -1,4 +1,4 @@
-const CACHE_NAME = 'eq-test-v15-tap';
+const CACHE_NAME = 'eq-test-v16-store';
 const APP_SCOPE = '/eq-test/';
 const ASSETS = [
   '/eq-test/',
